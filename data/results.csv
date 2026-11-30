@@ -27705,7 +27705,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1168,2026,19,pierre-gasly,alpine,mercedes,10,17.0,FIN,9.0,71.0,0.0,,False
 1168,2026,19,arvid-lindblad,racing-bulls,red-bull-ford,41,,DNF,8.0,58.0,0.0,Collision,False
 1168,2026,19,oliver-bearman,haas,ferrari,87,,DNF,14.0,47.0,0.0,Collision damage,False
-1168,2026,19,valtteri-bottas,cadillac,ferrari,77,,DNF,21.0,42.0,0.0,Accident,False
+1168,2026,19,valtteri-bottas,cadillac,ferrari,77,,DNF,21.0,42.0,0.0,Suspension,False
 1168,2026,19,lance-stroll,aston-martin,honda,18,,DNF,19.0,5.0,0.0,Engine,False
 1168,2026,19,fernando-alonso,aston-martin,honda,14,,DNF,17.0,5.0,0.0,Engine,False
 1169,2026,20,lando-norris,mclaren,mercedes,1,1.0,FIN,1.0,71.0,25.0,,False
@@ -27752,3 +27752,25 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1170,2026,21,arvid-lindblad,racing-bulls,red-bull-ford,41,,DNF,5.0,19.0,0.0,Spun off,False
 1170,2026,21,sergio-perez,cadillac,ferrari,11,,DNF,16.0,17.0,0.0,Collision,False
 1170,2026,21,alexander-albon,williams,mercedes,23,,DNS,14.0,0.0,0.0,Brakes,False
+1171,2026,22,kimi-antonelli,mercedes,mercedes,12,1.0,FIN,2.0,57.0,25.0,,False
+1171,2026,22,george-russell,mercedes,mercedes,63,2.0,FIN,1.0,57.0,18.0,,False
+1171,2026,22,oscar-piastri,mclaren,mercedes,81,3.0,FIN,4.0,57.0,15.0,,False
+1171,2026,22,max-verstappen,red-bull,red-bull-ford,3,4.0,FIN,6.0,57.0,12.0,,False
+1171,2026,22,lando-norris,mclaren,mercedes,1,5.0,FIN,3.0,57.0,10.0,,False
+1171,2026,22,lewis-hamilton,ferrari,ferrari,44,6.0,FIN,9.0,57.0,8.0,,False
+1171,2026,22,charles-leclerc,ferrari,ferrari,16,7.0,FIN,7.0,57.0,6.0,,False
+1171,2026,22,isack-hadjar,red-bull,red-bull-ford,6,8.0,FIN,5.0,57.0,4.0,,False
+1171,2026,22,liam-lawson,racing-bulls,red-bull-ford,30,9.0,FIN,10.0,56.0,2.0,,False
+1171,2026,22,gabriel-bortoleto,audi,audi,5,10.0,FIN,13.0,56.0,1.0,,False
+1171,2026,22,oliver-bearman,haas,ferrari,87,11.0,FIN,11.0,56.0,0.0,,False
+1171,2026,22,nico-hulkenberg,audi,audi,27,12.0,FIN,15.0,56.0,0.0,,False
+1171,2026,22,franco-colapinto,alpine,mercedes,43,13.0,FIN,14.0,56.0,0.0,,False
+1171,2026,22,pierre-gasly,alpine,mercedes,10,14.0,FIN,12.0,56.0,0.0,,False
+1171,2026,22,carlos-sainz-jr,williams,mercedes,55,15.0,FIN,16.0,56.0,0.0,,False
+1171,2026,22,rafael-camara,haas,ferrari,51,16.0,FIN,18.0,56.0,0.0,,False
+1171,2026,22,alexander-albon,williams,mercedes,23,17.0,FIN,17.0,55.0,0.0,,False
+1171,2026,22,sergio-perez,cadillac,ferrari,11,18.0,FIN,22.0,55.0,0.0,,False
+1171,2026,22,valtteri-bottas,cadillac,ferrari,77,19.0,FIN,21.0,54.0,0.0,,False
+1171,2026,22,fernando-alonso,aston-martin,honda,14,,DNF,19.0,34.0,0.0,Battery,False
+1171,2026,22,lance-stroll,aston-martin,honda,18,,DNF,20.0,25.0,0.0,Injury,False
+1171,2026,22,arvid-lindblad,racing-bulls,red-bull-ford,41,,DNF,8.0,12.0,0.0,Collision damage,False
