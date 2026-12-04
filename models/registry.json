@@ -118,33 +118,127 @@
      "races": 291
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "event": "backtest",
+   "calibration_gate": [
+    {
+     "stage": "post",
+     "score": "win_ll",
+     "raw": 1.39947,
+     "calibrated": 1.29096,
+     "difference": -0.10851,
+     "ci_low": -0.15284,
+     "ci_high": -0.06037,
+     "p": 0.0,
+     "races": 293
+    },
+    {
+     "stage": "post",
+     "score": "win_brier",
+     "raw": 0.63499,
+     "calibrated": 0.6095,
+     "difference": -0.02549,
+     "ci_low": -0.04705,
+     "ci_high": -0.00391,
+     "p": 0.0185,
+     "races": 293
+    },
+    {
+     "stage": "post",
+     "score": "podium_brier",
+     "raw": 0.06714,
+     "calibrated": 0.06578,
+     "difference": -0.00136,
+     "ci_low": -0.00213,
+     "ci_high": -0.00056,
+     "p": 0.0005,
+     "races": 293
+    },
+    {
+     "stage": "post",
+     "score": "points_brier",
+     "raw": 0.15279,
+     "calibrated": 0.15203,
+     "difference": -0.00076,
+     "ci_low": -0.00139,
+     "ci_high": -0.00012,
+     "p": 0.018,
+     "races": 293
+    },
+    {
+     "stage": "pre",
+     "score": "win_ll",
+     "raw": 1.75252,
+     "calibrated": 1.70091,
+     "difference": -0.05162,
+     "ci_low": -0.08815,
+     "ci_high": -0.01187,
+     "p": 0.01,
+     "races": 293
+    },
+    {
+     "stage": "pre",
+     "score": "win_brier",
+     "raw": 0.757,
+     "calibrated": 0.75858,
+     "difference": 0.00158,
+     "ci_low": -0.01306,
+     "ci_high": 0.01645,
+     "p": 0.835,
+     "races": 293
+    },
+    {
+     "stage": "pre",
+     "score": "podium_brier",
+     "raw": 0.08102,
+     "calibrated": 0.08021,
+     "difference": -0.00081,
+     "ci_low": -0.00165,
+     "ci_high": 6e-05,
+     "p": 0.063,
+     "races": 293
+    },
+    {
+     "stage": "pre",
+     "score": "points_brier",
+     "raw": 0.16666,
+     "calibrated": 0.16574,
+     "difference": -0.00092,
+     "ci_low": -0.00173,
+     "ci_high": -4e-05,
+     "p": 0.041,
+     "races": 293
+    }
+   ]
   }
  ],
  "calibration": {
   "post": {
-   "win_power": 1.591381738292007,
+   "win_power": 1.5933501095808884,
    "podium_platt": [
-    0.4358402948212252,
-    1.3884220226855737
+    0.4335415251816383,
+    1.3863055829311957
    ],
    "points_platt": [
-    0.020385404470656697,
-    1.1301877442431663
+    0.020887825599613295,
+    1.1329969799884185
    ],
-   "rows": 2695,
+   "rows": 2738,
    "seasons": "2021-2026"
   },
   "pre": {
-   "win_power": 1.4845887130910567,
+   "win_power": 1.4807768642862449,
    "podium_platt": [
-    0.34103339190428383,
-    1.2937910627512843
+    0.3403445148860573,
+    1.293373581899752
    ],
    "points_platt": [
-    0.011171698470257922,
-    1.121826246185321
+    0.0118831966873791,
+    1.1288181810867812
    ],
-   "rows": 2695,
+   "rows": 2738,
    "seasons": "2021-2026"
   }
  }
