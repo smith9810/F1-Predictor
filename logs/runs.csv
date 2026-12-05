@@ -31,3 +31,4 @@ run_at_utc,job,status,detail
 2026-12-04T06:44Z,backtest,ok,590 races
 2026-12-04T13:49Z,predict,ok,abu-dhabi 2026 (pre): already logged; dashboard files refreshed only
 2026-12-04T22:39Z,predict,ok,abu-dhabi 2026 (pre): already logged; dashboard files refreshed only
+2026-12-05T08:08Z,predict,ok,abu-dhabi 2026 (pre): already logged; dashboard files refreshed only
