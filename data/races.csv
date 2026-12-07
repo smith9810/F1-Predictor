@@ -1171,3 +1171,27 @@ race_id,season,round,date,time_utc,gp,name,circuit,circuit_type,laps,qualifying_
 1170,2026,21,2026-11-22,04:00,las-vegas,Formula 1 Heineken Las Vegas Grand Prix 2026,las-vegas,STREET,50,2026-11-21,04:00,False,21-las-vegas
 1171,2026,22,2026-11-29,16:00,qatar,Formula 1 Qatar Airways Qatar Grand Prix 2026,lusail,RACE,57,2026-11-28,18:00,False,22-qatar
 1172,2026,23,2026-12-06,13:00,abu-dhabi,Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026,yas-marina,RACE,58,2026-12-05,14:00,False,23-abu-dhabi
+1173,2027,1,2027-03-14,,bahrain,Formula 1 Gulf Air Bahrain Grand Prix 2027,bahrain,RACE,57,,,False,01-bahrain
+1174,2027,2,2027-03-21,,saudi-arabia,Formula 1 stc Saudi Arabian Grand Prix 2027,jeddah,STREET,50,,,False,02-saudi-arabia
+1175,2027,3,2027-04-04,,australia,Formula 1 Moët & Chandon Australian Grand Prix 2027,melbourne,STREET,58,,,False,03-australia
+1176,2027,4,2027-04-11,,japan,Formula 1 Lenovo Japanese Grand Prix 2027,suzuka,RACE,53,,,False,04-japan
+1177,2027,5,2027-04-18,,china,Formula 1 Heineken Chinese Grand Prix 2027,shanghai,RACE,56,,,False,05-china
+1178,2027,6,2027-05-02,,miami,Formula 1 Hard Rock Miami Grand Prix 2027,miami,STREET,57,,,False,06-miami
+1179,2027,7,2027-05-23,,canada,Formula 1 AWS Grand Prix du Canada 2027,montreal,STREET,68,,,False,07-canada
+1180,2027,8,2027-06-06,,monaco,Formula 1 Louis Vuitton Grand Prix de Monaco 2027,monaco,STREET,78,,,False,08-monaco
+1181,2027,9,2027-06-20,,portugal,Formula 1 MSC Cruises Grande Prémio de Portugal 2027,portimao,RACE,66,,,False,09-portugal
+1182,2027,10,2027-07-04,,great-britain,Formula 1 TAG Heuer British Grand Prix 2027,silverstone,RACE,52,,,False,10-great-britain
+1183,2027,11,2027-07-11,,austria,Formula 1 Qatar Airways Austrian Grand Prix 2027,spielberg,RACE,71,,,False,11-austria
+1184,2027,12,2027-07-25,,belgium,Formula 1 MSC Cruises Belgian Grand Prix 2027,spa-francorchamps,RACE,44,,,False,12-belgium
+1185,2027,13,2027-08-01,,hungary,Formula 1 Aramco Hungarian Grand Prix 2027,hungaroring,RACE,70,,,False,13-hungary
+1186,2027,14,2027-09-05,,italy,Formula 1 Pirelli Gran Premio d'Italia 2027,monza,RACE,53,,,False,14-italy
+1187,2027,15,2027-09-12,,spain,Formula 1 Lenovo Gran Premio de España 2027,madring,STREET,57,,,False,15-spain
+1188,2027,16,2027-09-26,,azerbaijan,Formula 1 Qatar Airways Azerbaijan Grand Prix 2027,baku,STREET,51,,,False,16-azerbaijan
+1189,2027,17,2027-10-03,,turkey,Formula 1 MSC Cruises Turkish Grand Prix 2027,istanbul,RACE,58,,,False,17-turkey
+1190,2027,18,2027-10-10,,singapore,Formula 1 Singapore Airlines Singapore Grand Prix 2027,marina-bay,STREET,62,,,False,18-singapore
+1191,2027,19,2027-10-24,,united-states,Formula 1 Pirelli United States Grand Prix 2027,austin,RACE,56,,,False,19-united-states
+1192,2027,20,2027-10-31,,mexico,Formula 1 Gran Premio de la Ciudad de México 2027,mexico-city,RACE,71,,,False,20-mexico
+1193,2027,21,2027-11-07,,sao-paulo,Formula 1 Heineken Grande Prêmio de São Paulo 2027,interlagos,RACE,71,,,False,21-sao-paulo
+1194,2027,22,2027-11-21,,las-vegas,Formula 1 Heineken Las Vegas Grand Prix 2027,las-vegas,STREET,50,,,False,22-las-vegas
+1195,2027,23,2027-12-05,,qatar,Formula 1 Qatar Airways Qatar Grand Prix 2027,lusail,RACE,57,,,False,23-qatar
+1196,2027,24,2027-12-12,,abu-dhabi,Formula 1 Etihad Airways Abu Dhabi Grand Prix 2027,yas-marina,RACE,58,,,False,24-abu-dhabi
