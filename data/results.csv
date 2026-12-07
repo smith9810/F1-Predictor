@@ -544,7 +544,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 23,1952,8,eric-brandon,cooper,bristol,36,13.0,FIN,20.0,73.0,0.0,,False
 23,1952,8,robert-manzon,gordini,gordini,2,14.0,FIN,7.0,71.0,0.0,,False
 23,1952,8,alan-brown,cooper,bristol,38,15.0,FIN,21.0,68.0,0.0,,False
-23,1952,8,stirling-moss,connaught,lea-francis,32,,DNF,9.0,60.0,0.0,Suspension,False
+23,1952,8,stirling-moss,connaught,lea-francis,32,,DNF,9.0,60.0,0.0,Engine,False
 23,1952,8,gino-bianco,maserati,maserati,46,,DNF,24.0,46.0,0.0,Engine,False
 23,1952,8,jean-behra,gordini,gordini,6,,DNF,11.0,42.0,0.0,Engine,False
 23,1952,8,mike-hawthorn,cooper,bristol,42,,NC,12.0,38.0,0.0,,False
@@ -7724,8 +7724,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 320,1979,7,alan-jones,williams,ford,27,,DNF,9.0,43.0,0.0,Steering,False
 320,1979,7,jean-pierre-jarier,tyrrell,ford,4,,DNF,6.0,34.0,0.0,Suspension,False
 320,1979,7,hans-joachim-stuck,ats-wheels,ford,9,,DNF,12.0,30.0,0.0,Wheel,False
-320,1979,7,niki-lauda,brabham,alfa-romeo,5,,DNF,4.0,21.0,0.0,Accident,False
-320,1979,7,didier-pironi,tyrrell,ford,3,,DNF,7.0,21.0,0.0,Accident,False
+320,1979,7,niki-lauda,brabham,alfa-romeo,5,,DNF,4.0,21.0,0.0,Collision,False
+320,1979,7,didier-pironi,tyrrell,ford,3,,DNF,7.0,21.0,0.0,Collision,False
 320,1979,7,mario-andretti,lotus,ford,1,,DNF,13.0,21.0,0.0,Suspension,False
 320,1979,7,emerson-fittipaldi,fittipaldi,ford,14,,DNF,17.0,17.0,0.0,Engine,False
 320,1979,7,rene-arnoux,renault,renault,16,,DNF,19.0,8.0,0.0,Accident,False
@@ -8035,7 +8035,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 331,1980,3,eddie-cheever,osella,ford,31,,DNF,22.0,8.0,0.0,Spun off,False
 331,1980,3,elio-de-angelis,lotus,ford,12,,DNF,14.0,1.0,0.0,Spun off,False
 331,1980,3,alain-prost,mclaren,ford,8,,DNS,,,0.0,Accident,False
-331,1980,3,marc-surer,ats-wheels,ford,9,,DNS,,,0.0,Accident,False
+331,1980,3,marc-surer,ats-wheels,ford,9,,DNQ,,,0.0,Accident,False
 331,1980,3,david-kennedy,shadow,ford,18,,DNQ,,,0.0,,False
 331,1980,3,jan-lammers,ats-wheels,ford,9,,DNQ,,,0.0,,False
 332,1980,4,nelson-piquet,brabham,ford,5,1.0,FIN,1.0,80.0,9.0,,False
@@ -8857,20 +8857,20 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 360,1982,3,raul-boesel,march,ford,18,9.0,FIN,23.0,70.0,0.0,,False
 360,1982,3,slim-borgudd,tyrrell,ford,4,10.0,FIN,24.0,68.0,0.0,,False
 360,1982,3,eddie-cheever,ligier,matra,25,,DNF,13.0,59.0,0.0,Gearbox,False
-360,1982,3,andrea-de-cesaris,alfa-romeo,alfa-romeo,22,,DNF,1.0,33.0,0.0,Accident,False
+360,1982,3,andrea-de-cesaris,alfa-romeo,alfa-romeo,22,,DNF,1.0,33.0,0.0,Spun Off,False
 360,1982,3,brian-henton,arrows,ford,29,,DNF,20.0,32.0,0.0,Spun off,False
-360,1982,3,roberto-guerrero,ensign,ford,14,,DNF,19.0,27.0,0.0,Accident,False
+360,1982,3,roberto-guerrero,ensign,ford,14,,DNF,19.0,27.0,0.0,Spun Off,False
 360,1982,3,jacques-laffite,ligier,matra,26,,DNF,15.0,26.0,0.0,Spun off,False
 360,1982,3,jean-pierre-jarier,osella,ford,31,,DNF,10.0,26.0,0.0,Transmission,False
-360,1982,3,nelson-piquet,brabham,ford,1,,DNF,6.0,25.0,0.0,Accident,False
+360,1982,3,nelson-piquet,brabham,ford,1,,DNF,6.0,25.0,0.0,Spun Off,False
 360,1982,3,derek-daly,theodore,ford,33,,DNF,22.0,23.0,0.0,Spun off,False
 360,1982,3,mario-andretti,williams,ford,5,,DNF,14.0,19.0,0.0,Suspension,False
-360,1982,3,alain-prost,renault,renault,15,,DNF,4.0,10.0,0.0,Suspension,False
-360,1982,3,didier-pironi,ferrari,ferrari,28,,DNF,9.0,6.0,0.0,Accident,False
+360,1982,3,alain-prost,renault,renault,15,,DNF,4.0,10.0,0.0,Spun Off,False
+360,1982,3,didier-pironi,ferrari,ferrari,28,,DNF,9.0,6.0,0.0,Spun Off,False
 360,1982,3,rene-arnoux,renault,renault,16,,DNF,3.0,5.0,0.0,Collision,False
 360,1982,3,bruno-giacomelli,alfa-romeo,alfa-romeo,23,,DNF,5.0,5.0,0.0,Collision,False
-360,1982,3,eliseo-salazar,ats-wheels,ford,10,,DNF,26.0,3.0,0.0,Accident,False
-360,1982,3,manfred-winkelhock,ats-wheels,ford,9,,DNF,25.0,1.0,0.0,Accident,False
+360,1982,3,eliseo-salazar,ats-wheels,ford,10,,DNF,26.0,3.0,0.0,Collision,False
+360,1982,3,manfred-winkelhock,ats-wheels,ford,9,,DNF,25.0,1.0,0.0,Collision,False
 360,1982,3,gilles-villeneuve,ferrari,ferrari,27,,DSQ,7.0,75.0,0.0,Illegal rear wing,False
 360,1982,3,teo-fabi,toleman,hart,36,,DNQ,,,0.0,,False
 360,1982,3,riccardo-paletti,osella,ford,32,,DNQ,,,0.0,,False
@@ -10794,7 +10794,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 431,1986,11,alessandro-nannini,minardi,motori-moderni,24,,DNF,17.0,30.0,0.0,Engine,False
 431,1986,11,michele-alboreto,ferrari,ferrari,27,,DNF,15.0,29.0,0.0,Accident,False
 431,1986,11,derek-warwick,brabham,bmw,8,,DNF,19.0,28.0,0.0,Accident,False
-431,1986,11,alain-prost,mclaren,tag,1,,DNF,3.0,23.0,0.0,Electrical,False
+431,1986,11,alain-prost,mclaren,tag,1,,DNF,3.0,23.0,0.0,Suspension,False
 431,1986,11,piercarlo-ghinzani,osella,alfa-romeo,21,,DNF,23.0,15.0,0.0,Suspension,False
 431,1986,11,christian-danner,arrows,bmw,17,,DNF,21.0,7.0,0.0,Suspension,False
 431,1986,11,riccardo-patrese,brabham,bmw,7,,DNF,14.0,5.0,0.0,Gearbox,False
@@ -11056,7 +11056,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 441,1987,5,martin-brundle,zakspeed,zakspeed,9,,DNF,15.0,16.0,0.0,Turbo,False
 441,1987,5,derek-warwick,arrows,megatron,17,,DNF,10.0,12.0,0.0,Accident,False
 441,1987,5,ivan-capelli,march,ford,16,,DNF,22.0,9.0,0.0,Electrical,False
-441,1987,5,teo-fabi,benetton,ford,19,,DNF,8.0,6.0,0.0,Accident,False
+441,1987,5,teo-fabi,benetton,ford,19,,DNF,8.0,6.0,0.0,Collision,False
 441,1987,5,alex-caffi,osella,alfa-romeo,21,,DNF,19.0,3.0,0.0,Transmission,False
 441,1987,5,andrea-de-cesaris,brabham,bmw,8,,DNF,17.0,2.0,0.0,Gearbox,False
 441,1987,5,adrian-campos,minardi,motori-moderni,23,,DNF,25.0,1.0,0.0,Accident,False
@@ -11379,7 +11379,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 453,1988,1,ivan-capelli,march,judd,16,,DNF,9.0,6.0,0.0,Engine,False
 453,1988,1,adrian-campos,minardi,ford,23,,DNF,23.0,5.0,0.0,Chassis,False
 453,1988,1,mauricio-gugelmin,march,judd,15,,DNF,13.0,0.0,0.0,Gearbox,False
-453,1988,1,oscar-larrauri,eurobrun,ford,32,,DNF,26.0,0.0,0.0,Electrical,False
+453,1988,1,oscar-larrauri,eurobrun,ford,32,,DNS,26.0,,0.0,Electrical,False
 453,1988,1,ayrton-senna,mclaren,honda,12,,DSQ,1.0,31.0,0.0,Illegal car change,False
 453,1988,1,julian-bailey,tyrrell,ford,4,,DNQ,,,0.0,,False
 453,1988,1,piercarlo-ghinzani,zakspeed,zakspeed,9,,DNQ,,,0.0,,False
@@ -11442,7 +11442,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 455,1988,3,gabriele-tarquini,coloni,ford,31,,DNF,24.0,5.0,0.0,Suspension,False
 455,1988,3,nelson-piquet,lotus,honda,1,,DNF,11.0,1.0,0.0,Collision,False
 455,1988,3,alex-caffi,dallara,ford,36,,DNF,17.0,0.0,0.0,Spun off,False
-455,1988,3,philippe-streiff,ags,ford,14,,DNF,12.0,0.0,0.0,Throttle,False
+455,1988,3,philippe-streiff,ags,ford,14,,DNS,12.0,,0.0,Throttle,False
 455,1988,3,satoru-nakajima,lotus,honda,2,,DNQ,,,0.0,,False
 455,1988,3,bernd-schneider,zakspeed,zakspeed,10,,DNQ,,,0.0,,False
 455,1988,3,adrian-campos,minardi,ford,23,,DNQ,,,0.0,,False
@@ -11913,7 +11913,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 470,1989,2,gerhard-berger,ferrari,ferrari,28,,DNF,5.0,3.0,0.0,Accident,False
 470,1989,2,ivan-capelli,march,judd,16,,DNF,13.0,1.0,0.0,Spun off,False
 470,1989,2,philippe-alliot,lola,lamborghini,30,,DNF,20.0,0.0,0.0,Electrical,False
-470,1989,2,yannick-dalmas,lola,lamborghini,29,,DNF,26.0,0.0,0.0,Electrical,False
+470,1989,2,yannick-dalmas,lola,lamborghini,29,,DNS,26.0,,0.0,Electrical,False
 470,1989,2,olivier-grouillard,ligier,ford,26,,DSQ,10.0,4.0,0.0,Illegal car repairs,False
 470,1989,2,michele-alboreto,tyrrell,ford,4,,DNQ,,,0.0,,False
 470,1989,2,rene-arnoux,ligier,ford,25,,DNQ,,,0.0,,False
@@ -13073,7 +13073,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 502,1991,2,satoru-nakajima,tyrrell,honda,3,,DNF,16.0,12.0,0.0,Spun off,False
 502,1991,2,mauricio-gugelmin,leyton-house,ilmor,15,,DNF,8.0,9.0,0.0,Physical,False
 502,1991,2,gabriele-tarquini,ags,ford,17,,DNF,24.0,0.0,0.0,Suspension,False
-502,1991,2,aguri-suzuki,lola,ford,30,,DNF,17.0,0.0,0.0,Fuel pump,False
+502,1991,2,aguri-suzuki,lola,ford,30,,DNS,17.0,,0.0,Fuel pump,False
 502,1991,2,alex-caffi,footwork,porsche,10,,DNQ,,,0.0,,False
 502,1991,2,stefan-johansson,ags,ford,18,,DNQ,,,0.0,,False
 502,1991,2,michele-alboreto,footwork,porsche,9,,DNQ,,,0.0,,False
@@ -14773,7 +14773,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 560,1994,12,yannick-dalmas,larrousse,ford,19,,DNF,23.0,18.0,0.0,Spun off,False
 560,1994,12,jean-alesi,ferrari,ferrari,27,,DNF,1.0,14.0,0.0,Gearbox,False
 560,1994,12,johnny-herbert,lotus,mugen-honda,12,,DNF,4.0,13.0,0.0,Alternator,False
-560,1994,12,jos-verstappen,benetton,ford,6,,DNF,10.0,0.0,0.0,Collision,False
+560,1994,12,jos-verstappen,benetton,ford,6,,DNF,10.0,0.0,0.0,Puncture,False
 560,1994,12,gianni-morbidelli,footwork,ford,10,,DNF,17.0,0.0,0.0,Collision,False
 560,1994,12,alex-zanardi,lotus,mugen-honda,11,,DNF,13.0,0.0,0.0,Collision,False
 560,1994,12,bertrand-gachot,pacific,ilmor,34,,DNQ,,,0.0,,False
@@ -14858,7 +14858,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 563,1994,15,johnny-herbert,benetton,ford,6,,DNF,5.0,3.0,0.0,Spun off,False
 563,1994,15,ukyo-katayama,tyrrell,yamaha,3,,DNF,14.0,3.0,0.0,Spun off,False
 563,1994,15,taki-inoue,simtek,ford,32,,DNF,26.0,3.0,0.0,Spun off,False
-563,1994,15,hideki-noda,larrousse,ford,19,,DNF,26.0,0.0,0.0,Spun off,False
+563,1994,15,hideki-noda,larrousse,ford,19,,DNF,26.0,0.0,0.0,Electrical,False
 563,1994,15,jj-lehto,sauber,mercedes,29,,DNF,15.0,0.0,0.0,Engine,False
 563,1994,15,bertrand-gachot,pacific,ilmor,34,,DNQ,,,0.0,,False
 563,1994,15,paul-belmondo,pacific,ilmor,33,,DNQ,,,0.0,,False
@@ -16348,7 +16348,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 629,1998,15,mika-salo,arrows,arrows,17,14.0,FIN,16.0,65.0,0.0,,False
 629,1998,15,shinji-nakano,minardi,ford,22,15.0,FIN,20.0,65.0,0.0,,False
 629,1998,15,toranosuke-takagi,tyrrell,ford,21,16.0,FIN,19.0,65.0,0.0,,False
-629,1998,15,esteban-tuero,minardi,ford,23,,NC,21.0,56.0,0.0,,False
+629,1998,15,esteban-tuero,minardi,ford,23,,NC,21.0,56.0,0.0,Engine,False
 629,1998,15,ralf-schumacher,jordan,mugen-honda,10,,DNF,6.0,53.0,0.0,Brakes,False
 629,1998,15,johnny-herbert,sauber,petronas,15,,DNF,13.0,37.0,0.0,Engine,False
 629,1998,15,ricardo-rosset,tyrrell,ford,20,,DNF,22.0,36.0,0.0,Engine,False
@@ -17093,7 +17093,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 663,2000,17,jean-alesi,prost,peugeot,14,11.0,FIN,18.0,55.0,0.0,,False
 663,2000,17,jarno-trulli,jordan,mugen-honda,6,12.0,FIN,9.0,55.0,0.0,,False
 663,2000,17,gaston-mazzacane,minardi,fondmetal,21,13.0,FIN,22.0,50.0,0.0,Engine,False
-663,2000,17,johnny-herbert,jaguar,cosworth,8,,DNF,12.0,48.0,0.0,Accident,False
+663,2000,17,johnny-herbert,jaguar,cosworth,8,,DNF,12.0,48.0,0.0,Suspension,False
 663,2000,17,ricardo-zonta,bar,honda,23,,DNF,11.0,46.0,0.0,Engine,False
 663,2000,17,ralf-schumacher,williams,bmw,9,,DNF,8.0,43.0,0.0,Hydraulics,False
 663,2000,17,marc-gene,minardi,fondmetal,20,,DNF,21.0,36.0,0.0,Wheel,False
@@ -18731,7 +18731,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 742,2005,11,david-coulthard,red-bull,cosworth,14,13.0,FIN,13.0,59.0,0.0,,False
 742,2005,11,jacques-villeneuve,sauber,petronas,11,14.0,FIN,10.0,59.0,0.0,,False
 742,2005,11,christian-klien,red-bull,cosworth,15,15.0,FIN,15.0,59.0,0.0,,False
-742,2005,11,takuma-sato,bar,honda,4,16.0,FIN,7.0,58.0,0.0,,False
+742,2005,11,takuma-sato,bar,honda,4,16.0,FIN,20.0,58.0,0.0,,False
 742,2005,11,tiago-monteiro,jordan,toyota,18,17.0,FIN,20.0,58.0,0.0,,False
 742,2005,11,christijan-albers,minardi,cosworth,21,18.0,FIN,18.0,57.0,0.0,,False
 742,2005,11,patrick-friesacher,minardi,cosworth,20,19.0,FIN,19.0,56.0,0.0,,False
@@ -19313,7 +19313,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 769,2007,1,david-coulthard,red-bull,renault,14,,DNF,18.0,48.0,0.0,Collision,False
 769,2007,1,robert-kubica,bmw-sauber,bmw,10,,DNF,5.0,36.0,0.0,Gearbox,False
 769,2007,1,scott-speed,toro-rosso,ferrari,19,,DNF,17.0,28.0,0.0,Puncture,False
-769,2007,1,christijan-albers,spyker,ferrari,21,,DNF,21.0,10.0,0.0,Accident,False
+769,2007,1,christijan-albers,spyker,ferrari,21,,DNF,22.0,10.0,0.0,Accident,False
 770,2007,2,fernando-alonso,mclaren,mercedes,1,1.0,FIN,2.0,56.0,10.0,,False
 770,2007,2,lewis-hamilton,mclaren,mercedes,2,2.0,FIN,4.0,56.0,8.0,,False
 770,2007,2,kimi-raikkonen,ferrari,ferrari,6,3.0,FIN,3.0,56.0,6.0,,False
@@ -19462,7 +19462,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 776,2007,8,alexander-wurz,williams,toyota,17,14.0,FIN,18.0,69.0,0.0,,False
 776,2007,8,heikki-kovalainen,renault,renault,4,15.0,FIN,6.0,69.0,0.0,,False
 776,2007,8,takuma-sato,super-aguri,honda,22,16.0,FIN,22.0,68.0,0.0,,False
-776,2007,8,adrian-sutil,spyker,ferrari,20,17.0,FIN,21.0,68.0,0.0,,False
+776,2007,8,adrian-sutil,spyker,ferrari,20,17.0,FIN,22.0,68.0,0.0,,False
 776,2007,8,scott-speed,toro-rosso,ferrari,19,,DNF,15.0,55.0,0.0,Gearbox,False
 776,2007,8,christijan-albers,spyker,ferrari,21,,DNF,20.0,28.0,0.0,Fuel rig,False
 776,2007,8,anthony-davidson,super-aguri,honda,23,,DNF,19.0,1.0,0.0,Collision,False
@@ -19593,7 +19593,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 782,2007,14,rubens-barrichello,honda,honda,8,13.0,FIN,17.0,43.0,0.0,,False
 782,2007,14,adrian-sutil,spyker,ferrari,20,14.0,FIN,19.0,43.0,0.0,,False
 782,2007,14,takuma-sato,super-aguri,honda,22,15.0,FIN,18.0,43.0,0.0,,False
-782,2007,14,anthony-davidson,super-aguri,honda,23,16.0,FIN,20.0,43.0,0.0,,False
+782,2007,14,anthony-davidson,super-aguri,honda,23,16.0,FIN,22.0,43.0,0.0,,False
 782,2007,14,sakon-yamamoto,spyker,ferrari,21,17.0,FIN,21.0,43.0,0.0,,False
 782,2007,14,jenson-button,honda,honda,7,,DNF,12.0,36.0,0.0,Hydraulics,False
 782,2007,14,alexander-wurz,williams,toyota,17,,DNF,15.0,34.0,0.0,Fuel pressure,False
@@ -19658,7 +19658,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 785,2007,17,takuma-sato,super-aguri,honda,22,12.0,FIN,18.0,69.0,0.0,,False
 785,2007,17,vitantonio-liuzzi,toro-rosso,ferrari,18,13.0,FIN,14.0,69.0,0.0,,False
 785,2007,17,anthony-davidson,super-aguri,honda,23,14.0,FIN,20.0,68.0,0.0,,False
-785,2007,17,adrian-sutil,spyker,ferrari,20,,DNF,21.0,43.0,0.0,Brakes,False
+785,2007,17,adrian-sutil,spyker,ferrari,20,,DNF,22.0,43.0,0.0,Brakes,False
 785,2007,17,rubens-barrichello,honda,honda,8,,DNF,11.0,40.0,0.0,Engine,False
 785,2007,17,heikki-kovalainen,renault,renault,4,,DNF,17.0,35.0,0.0,Accident,False
 785,2007,17,sebastian-vettel,toro-rosso,ferrari,19,,DNF,13.0,34.0,0.0,Hydraulics,False
@@ -19781,7 +19781,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 791,2008,6,sebastian-vettel,toro-rosso,ferrari,15,5.0,FIN,19.0,76.0,4.0,,False
 791,2008,6,rubens-barrichello,honda,honda,17,6.0,FIN,14.0,76.0,3.0,,False
 791,2008,6,kazuki-nakajima,williams,toyota,8,7.0,FIN,13.0,76.0,2.0,,False
-791,2008,6,heikki-kovalainen,mclaren,mercedes,23,8.0,FIN,4.0,76.0,1.0,,False
+791,2008,6,heikki-kovalainen,mclaren,mercedes,23,8.0,FIN,20.0,76.0,1.0,,False
 791,2008,6,kimi-raikkonen,ferrari,ferrari,1,9.0,FIN,2.0,76.0,0.0,,False
 791,2008,6,fernando-alonso,renault,renault,5,10.0,FIN,7.0,75.0,0.0,,False
 791,2008,6,jenson-button,honda,honda,16,11.0,FIN,11.0,75.0,0.0,,False
@@ -21328,7 +21328,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 860,2012,2,heikki-kovalainen,caterham,renault,20,18.0,FIN,24.0,55.0,0.0,,False
 860,2012,2,pastor-maldonado,williams,renault,18,19.0,FIN,11.0,54.0,0.0,Engine,False
 860,2012,2,charles-pic,marussia,cosworth,25,20.0,FIN,21.0,54.0,0.0,,False
-860,2012,2,pedro-de-la-rosa,hrt,cosworth,22,21.0,FIN,22.0,54.0,0.0,,False
+860,2012,2,pedro-de-la-rosa,hrt,cosworth,22,21.0,FIN,24.0,54.0,0.0,,False
 860,2012,2,narain-karthikeyan,hrt,cosworth,23,22.0,FIN,23.0,54.0,0.0,,False
 860,2012,2,kamui-kobayashi,sauber,ferrari,14,,DNF,17.0,46.0,0.0,Brakes,False
 860,2012,2,romain-grosjean,lotus-f1,renault,10,,DNF,6.0,3.0,0.0,Spun off,False
@@ -21547,7 +21547,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 869,2012,11,timo-glock,marussia,cosworth,24,21.0,FIN,22.0,66.0,0.0,,False
 869,2012,11,pedro-de-la-rosa,hrt,cosworth,22,22.0,FIN,23.0,66.0,0.0,,False
 869,2012,11,narain-karthikeyan,hrt,cosworth,23,,DNF,24.0,60.0,0.0,Steering,False
-869,2012,11,michael-schumacher,mercedes,mercedes,7,,DNF,17.0,58.0,0.0,Technical defect,False
+869,2012,11,michael-schumacher,mercedes,mercedes,7,,DNF,24.0,58.0,0.0,Technical defect,False
 870,2012,12,jenson-button,mclaren,mercedes,3,1.0,FIN,1.0,44.0,25.0,,False
 870,2012,12,sebastian-vettel,red-bull,renault,1,2.0,FIN,10.0,44.0,18.0,,False
 870,2012,12,kimi-raikkonen,lotus-f1,renault,9,3.0,FIN,3.0,44.0,15.0,,False
@@ -22196,14 +22196,14 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 898,2014,1,esteban-gutierrez,sauber,ferrari,21,12.0,FIN,20.0,56.0,0.0,,False
 898,2014,1,max-chilton,marussia,ferrari,4,13.0,FIN,22.0,55.0,0.0,,False
 898,2014,1,jules-bianchi,marussia,ferrari,17,,NC,22.0,49.0,0.0,,False
-898,2014,1,romain-grosjean,lotus-f1,renault,8,,DNF,22.0,43.0,0.0,Power unit,False
-898,2014,1,pastor-maldonado,lotus-f1,renault,13,,DNF,21.0,29.0,0.0,Power unit,False
+898,2014,1,romain-grosjean,lotus-f1,renault,8,,DNF,22.0,43.0,0.0,Electrical,False
+898,2014,1,pastor-maldonado,lotus-f1,renault,13,,DNF,21.0,29.0,0.0,Electrical,False
 898,2014,1,marcus-ericsson,caterham,renault,9,,DNF,19.0,27.0,0.0,Oil pressure,False
-898,2014,1,sebastian-vettel,red-bull,renault,1,,DNF,12.0,3.0,0.0,Power unit,False
-898,2014,1,lewis-hamilton,mercedes,mercedes,44,,DNF,1.0,2.0,0.0,Power unit,False
+898,2014,1,sebastian-vettel,red-bull,renault,1,,DNF,12.0,3.0,0.0,Engine,False
+898,2014,1,lewis-hamilton,mercedes,mercedes,44,,DNF,1.0,2.0,0.0,Engine,False
 898,2014,1,felipe-massa,williams,mercedes,19,,DNF,9.0,0.0,0.0,Collision,False
 898,2014,1,kamui-kobayashi,caterham,renault,10,,DNF,14.0,0.0,0.0,Collision,False
-898,2014,1,daniel-ricciardo,red-bull,renault,3,,DSQ,2.0,57.0,0.0,Fuel,False
+898,2014,1,daniel-ricciardo,red-bull,renault,3,,DSQ,2.0,57.0,0.0,Illegal fuel meter,False
 899,2014,2,lewis-hamilton,mercedes,mercedes,44,1.0,FIN,1.0,56.0,25.0,,False
 899,2014,2,nico-rosberg,mercedes,mercedes,6,2.0,FIN,3.0,56.0,18.0,,False
 899,2014,2,sebastian-vettel,red-bull,renault,1,3.0,FIN,2.0,56.0,15.0,,False
@@ -22247,7 +22247,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 900,2014,3,esteban-gutierrez,sauber,ferrari,21,,DNF,15.0,39.0,0.0,Collision,False
 900,2014,3,marcus-ericsson,caterham,renault,9,,DNF,20.0,33.0,0.0,Oil leak,False
 900,2014,3,jean-eric-vergne,toro-rosso,renault,25,,DNF,14.0,18.0,0.0,Collision damage,False
-900,2014,3,adrian-sutil,sauber,ferrari,99,,DNF,22.0,17.0,0.0,Collision,False
+900,2014,3,adrian-sutil,sauber,ferrari,99,,DNF,22.0,17.0,0.0,Collision damage,False
 901,2014,4,lewis-hamilton,mercedes,mercedes,44,1.0,FIN,1.0,54.0,25.0,,False
 901,2014,4,nico-rosberg,mercedes,mercedes,6,2.0,FIN,4.0,54.0,18.0,,False
 901,2014,4,fernando-alonso,ferrari,ferrari,14,3.0,FIN,5.0,54.0,15.0,,False
@@ -22311,7 +22311,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 903,2014,6,jean-eric-vergne,toro-rosso,renault,25,,DNF,7.0,50.0,0.0,Exhaust,False
 903,2014,6,adrian-sutil,sauber,ferrari,99,,DNF,18.0,23.0,0.0,Accident,False
 903,2014,6,daniil-kvyat,toro-rosso,renault,26,,DNF,9.0,10.0,0.0,Exhaust,False
-903,2014,6,sebastian-vettel,red-bull,renault,1,,DNF,4.0,5.0,0.0,Turbo,False
+903,2014,6,sebastian-vettel,red-bull,renault,1,,DNF,4.0,5.0,0.0,Turbocharger,False
 903,2014,6,sergio-perez,force-india,mercedes,11,,DNF,10.0,0.0,0.0,Collision,False
 903,2014,6,pastor-maldonado,lotus-f1,renault,13,,DNS,15.0,,0.0,Fuel pump,False
 904,2014,7,daniel-ricciardo,red-bull,renault,3,1.0,FIN,6.0,70.0,25.0,,False
@@ -22327,15 +22327,15 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 904,2014,7,sergio-perez,force-india,mercedes,11,11.0,FIN,13.0,69.0,0.0,Collision,False
 904,2014,7,felipe-massa,williams,mercedes,19,12.0,FIN,5.0,69.0,0.0,Collision,False
 904,2014,7,adrian-sutil,sauber,ferrari,99,13.0,FIN,16.0,69.0,0.0,,False
-904,2014,7,esteban-gutierrez,sauber,ferrari,21,14.0,FIN,22.0,64.0,0.0,Energy storage system failure,False
+904,2014,7,esteban-gutierrez,sauber,ferrari,21,14.0,FIN,22.0,64.0,0.0,Electrical,False
 904,2014,7,romain-grosjean,lotus-f1,renault,8,,DNF,14.0,59.0,0.0,Rear wing,False
-904,2014,7,daniil-kvyat,toro-rosso,renault,26,,DNF,15.0,47.0,0.0,Drivetrain,False
+904,2014,7,daniil-kvyat,toro-rosso,renault,26,,DNF,15.0,47.0,0.0,Engine,False
 904,2014,7,lewis-hamilton,mercedes,mercedes,44,,DNF,2.0,46.0,0.0,Brakes,False
 904,2014,7,kamui-kobayashi,caterham,renault,10,,DNF,21.0,23.0,0.0,Suspension,False
-904,2014,7,pastor-maldonado,lotus-f1,renault,13,,DNF,17.0,21.0,0.0,Power unit,False
-904,2014,7,marcus-ericsson,caterham,renault,9,,DNF,20.0,7.0,0.0,Turbo,False
-904,2014,7,max-chilton,marussia,ferrari,4,,DNF,18.0,0.0,0.0,Accident,False
-904,2014,7,jules-bianchi,marussia,ferrari,17,,DNF,19.0,0.0,0.0,Accident,False
+904,2014,7,pastor-maldonado,lotus-f1,renault,13,,DNF,17.0,21.0,0.0,Engine,False
+904,2014,7,marcus-ericsson,caterham,renault,9,,DNF,20.0,7.0,0.0,Turbocharger,False
+904,2014,7,max-chilton,marussia,ferrari,4,,DNF,18.0,0.0,0.0,Collision,False
+904,2014,7,jules-bianchi,marussia,ferrari,17,,DNF,19.0,0.0,0.0,Collision,False
 905,2014,8,nico-rosberg,mercedes,mercedes,6,1.0,FIN,3.0,71.0,25.0,,False
 905,2014,8,lewis-hamilton,mercedes,mercedes,44,2.0,FIN,9.0,71.0,18.0,,False
 905,2014,8,valtteri-bottas,williams,mercedes,77,3.0,FIN,2.0,71.0,15.0,,False
@@ -22415,7 +22415,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 908,2014,11,adrian-sutil,sauber,ferrari,99,11.0,FIN,11.0,70.0,0.0,,False
 908,2014,11,kevin-magnussen,mclaren,mercedes,20,12.0,FIN,22.0,70.0,0.0,,False
 908,2014,11,pastor-maldonado,lotus-f1,renault,13,13.0,FIN,20.0,70.0,0.0,,False
-908,2014,11,daniil-kvyat,toro-rosso,renault,26,14.0,FIN,10.0,69.0,0.0,,False
+908,2014,11,daniil-kvyat,toro-rosso,renault,26,14.0,FIN,22.0,69.0,0.0,,False
 908,2014,11,jules-bianchi,marussia,ferrari,17,15.0,FIN,15.0,69.0,0.0,,False
 908,2014,11,max-chilton,marussia,ferrari,4,16.0,FIN,18.0,69.0,0.0,,False
 908,2014,11,esteban-gutierrez,sauber,ferrari,21,,DNF,13.0,32.0,0.0,Electrical,False
@@ -23530,7 +23530,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 961,2017,5,valtteri-bottas,mercedes,mercedes,77,,DNF,3.0,38.0,0.0,Engine,False
 961,2017,5,stoffel-vandoorne,mclaren,honda,2,,DNF,20.0,32.0,0.0,Accident,False
 961,2017,5,max-verstappen,red-bull,tag-heuer,33,,DNF,5.0,1.0,0.0,Collision damage,False
-961,2017,5,kimi-raikkonen,ferrari,ferrari,7,,DNF,4.0,0.0,0.0,Collision,False
+961,2017,5,kimi-raikkonen,ferrari,ferrari,7,,DNF,4.0,0.0,0.0,Collision damage,False
 962,2017,6,sebastian-vettel,ferrari,ferrari,5,1.0,FIN,2.0,78.0,25.0,,False
 962,2017,6,kimi-raikkonen,ferrari,ferrari,7,2.0,FIN,1.0,78.0,18.0,,False
 962,2017,6,daniel-ricciardo,red-bull,tag-heuer,3,3.0,FIN,5.0,78.0,15.0,,False
@@ -23588,7 +23588,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 964,2017,8,sergio-perez,force-india,mercedes,11,,DNF,6.0,39.0,0.0,Collision damage,False
 964,2017,8,felipe-massa,williams,mercedes,19,,DNF,9.0,25.0,0.0,Suspension,False
 964,2017,8,nico-hulkenberg,renault,renault,27,,DNF,13.0,24.0,0.0,Accident,False
-964,2017,8,max-verstappen,red-bull,tag-heuer,33,,DNF,5.0,12.0,0.0,Oil pressure,False
+964,2017,8,max-verstappen,red-bull,tag-heuer,33,,DNF,5.0,12.0,0.0,Engine,False
 964,2017,8,daniil-kvyat,toro-rosso,toro-rosso,26,,DNF,11.0,9.0,0.0,Electrical,False
 964,2017,8,jolyon-palmer,renault,renault,30,,DNF,20.0,7.0,0.0,Engine,False
 965,2017,9,valtteri-bottas,mercedes,mercedes,77,1.0,FIN,1.0,71.0,25.0,,False
@@ -23829,7 +23829,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 976,2017,20,pierre-gasly,toro-rosso,toro-rosso,10,16.0,FIN,17.0,54.0,0.0,,False
 976,2017,20,marcus-ericsson,sauber,ferrari,9,17.0,FIN,19.0,54.0,0.0,,False
 976,2017,20,lance-stroll,williams,mercedes,18,18.0,FIN,15.0,54.0,0.0,,False
-976,2017,20,carlos-sainz-jr,renault,renault,55,,DNF,12.0,31.0,0.0,Wheel,False
+976,2017,20,carlos-sainz-jr,renault,renault,55,,DNF,12.0,31.0,0.0,Loose wheel,False
 976,2017,20,daniel-ricciardo,red-bull,tag-heuer,3,,DNF,4.0,20.0,0.0,Hydraulics,False
 977,2018,1,sebastian-vettel,ferrari,ferrari,5,1.0,FIN,3.0,58.0,25.0,,False
 977,2018,1,lewis-hamilton,mercedes,mercedes,44,2.0,FIN,1.0,58.0,18.0,,False
@@ -23846,8 +23846,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 977,2018,1,charles-leclerc,sauber,ferrari,16,13.0,FIN,18.0,58.0,0.0,,False
 977,2018,1,lance-stroll,williams,mercedes,18,14.0,FIN,13.0,58.0,0.0,,False
 977,2018,1,brendon-hartley,toro-rosso,honda,28,15.0,FIN,16.0,57.0,0.0,,False
-977,2018,1,romain-grosjean,haas,ferrari,8,,DNF,6.0,24.0,0.0,Wheel,False
-977,2018,1,kevin-magnussen,haas,ferrari,20,,DNF,5.0,22.0,0.0,Wheel,False
+977,2018,1,romain-grosjean,haas,ferrari,8,,DNF,6.0,24.0,0.0,Loose wheel,False
+977,2018,1,kevin-magnussen,haas,ferrari,20,,DNF,5.0,22.0,0.0,Loose wheel,False
 977,2018,1,pierre-gasly,toro-rosso,honda,10,,DNF,20.0,13.0,0.0,Engine,False
 977,2018,1,marcus-ericsson,sauber,ferrari,9,,DNF,17.0,5.0,0.0,Hydraulics,False
 977,2018,1,sergey-sirotkin,williams,mercedes,35,,DNF,19.0,4.0,0.0,Brakes,False
@@ -23927,7 +23927,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 981,2018,5,sergey-sirotkin,williams,mercedes,35,14.0,FIN,19.0,63.0,0.0,,False
 981,2018,5,stoffel-vandoorne,mclaren,renault,2,,DNF,11.0,45.0,0.0,Gearbox,False
 981,2018,5,esteban-ocon,force-india,mercedes,31,,DNF,13.0,38.0,0.0,Oil leak,False
-981,2018,5,kimi-raikkonen,ferrari,ferrari,7,,DNF,4.0,25.0,0.0,Turbo,False
+981,2018,5,kimi-raikkonen,ferrari,ferrari,7,,DNF,4.0,25.0,0.0,Turbocharger,False
 981,2018,5,romain-grosjean,haas,ferrari,8,,DNF,10.0,0.0,0.0,Collision,False
 981,2018,5,pierre-gasly,toro-rosso,honda,10,,DNF,12.0,0.0,0.0,Collision,False
 981,2018,5,nico-hulkenberg,renault,renault,27,,DNF,16.0,0.0,0.0,Collision,False
@@ -25547,7 +25547,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1062,2022,5,nicholas-latifi,williams,mercedes,6,14.0,FIN,19.0,57.0,0.0,,False
 1062,2022,5,mick-schumacher,haas,ferrari,47,15.0,FIN,15.0,57.0,0.0,,False
 1062,2022,5,kevin-magnussen,haas,ferrari,20,16.0,FIN,16.0,56.0,0.0,Front wing,False
-1062,2022,5,sebastian-vettel,aston-martin,mercedes,5,17.0,FIN,20.0,54.0,0.0,Collision,False
+1062,2022,5,sebastian-vettel,aston-martin,mercedes,5,17.0,FIN,20.0,54.0,0.0,Collision damage,False
 1062,2022,5,pierre-gasly,alphatauri,rbpt,10,,DNF,7.0,45.0,0.0,Suspension,False
 1062,2022,5,lando-norris,mclaren,mercedes,4,,DNF,8.0,39.0,0.0,Collision,False
 1062,2022,5,guanyu-zhou,alfa-romeo,ferrari,24,,DNF,17.0,6.0,0.0,Water leak,False
@@ -26108,7 +26108,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1090,2023,11,yuki-tsunoda,alphatauri,honda-rbpt,22,15.0,FIN,17.0,69.0,0.0,,False
 1090,2023,11,guanyu-zhou,alfa-romeo,ferrari,24,16.0,FIN,5.0,69.0,0.0,,False
 1090,2023,11,kevin-magnussen,haas,ferrari,20,17.0,FIN,19.0,69.0,0.0,,False
-1090,2023,11,logan-sargeant,williams,mercedes,2,18.0,FIN,20.0,67.0,0.0,Withdrew,False
+1090,2023,11,logan-sargeant,williams,mercedes,2,18.0,FIN,20.0,67.0,0.0,Puncture damage,False
 1090,2023,11,esteban-ocon,alpine,renault,31,,DNF,12.0,2.0,0.0,Collision,False
 1090,2023,11,pierre-gasly,alpine,renault,10,,DNF,15.0,1.0,0.0,Collision,False
 1091,2023,12,max-verstappen,red-bull,honda-rbpt,1,1.0,FIN,6.0,44.0,25.0,,False
@@ -27266,7 +27266,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1148,2025,23,franco-colapinto,alpine,renault,43,14.0,FIN,20.0,56.0,0.0,,False
 1148,2025,23,esteban-ocon,haas,ferrari,31,15.0,FIN,16.0,56.0,0.0,,False
 1148,2025,23,pierre-gasly,alpine,renault,10,16.0,FIN,9.0,56.0,0.0,,False
-1148,2025,23,lance-stroll,aston-martin,mercedes,18,17.0,FIN,18.0,55.0,0.0,Collision damage,False
+1148,2025,23,lance-stroll,aston-martin,mercedes,18,17.0,FIN,18.0,55.0,0.0,Puncture,False
 1148,2025,23,isack-hadjar,racing-bulls,honda-rbpt,6,18.0,FIN,6.0,55.0,0.0,Puncture,False
 1148,2025,23,oliver-bearman,haas,ferrari,87,,DNF,13.0,41.0,0.0,Pit stop issue,False
 1148,2025,23,nico-hulkenberg,kick-sauber,ferrari,27,,DNF,11.0,6.0,0.0,Collision,False
@@ -27774,3 +27774,25 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1171,2026,22,fernando-alonso,aston-martin,honda,14,,DNF,19.0,34.0,0.0,Battery,False
 1171,2026,22,lance-stroll,aston-martin,honda,18,,DNF,20.0,25.0,0.0,Injury,False
 1171,2026,22,arvid-lindblad,racing-bulls,red-bull-ford,41,,DNF,8.0,12.0,0.0,Collision damage,False
+1172,2026,23,max-verstappen,red-bull,red-bull-ford,3,1.0,FIN,4.0,58.0,25.0,,False
+1172,2026,23,oscar-piastri,mclaren,mercedes,81,2.0,FIN,5.0,58.0,18.0,,False
+1172,2026,23,kimi-antonelli,mercedes,mercedes,12,3.0,FIN,2.0,58.0,15.0,,False
+1172,2026,23,george-russell,mercedes,mercedes,63,4.0,FIN,3.0,58.0,12.0,,False
+1172,2026,23,lando-norris,mclaren,mercedes,1,5.0,FIN,7.0,58.0,10.0,,False
+1172,2026,23,lewis-hamilton,ferrari,ferrari,44,6.0,FIN,6.0,58.0,8.0,,False
+1172,2026,23,charles-leclerc,ferrari,ferrari,16,7.0,FIN,8.0,58.0,6.0,,False
+1172,2026,23,isack-hadjar,red-bull,red-bull-ford,6,8.0,FIN,1.0,58.0,4.0,,False
+1172,2026,23,pierre-gasly,alpine,mercedes,10,9.0,FIN,11.0,58.0,2.0,,False
+1172,2026,23,oliver-bearman,haas,ferrari,87,10.0,FIN,14.0,58.0,1.0,,False
+1172,2026,23,franco-colapinto,alpine,mercedes,43,11.0,FIN,13.0,58.0,0.0,,False
+1172,2026,23,nico-hulkenberg,audi,audi,27,12.0,FIN,12.0,58.0,0.0,,False
+1172,2026,23,liam-lawson,racing-bulls,red-bull-ford,30,13.0,FIN,10.0,58.0,0.0,,False
+1172,2026,23,carlos-sainz-jr,williams,mercedes,55,14.0,FIN,15.0,57.0,0.0,,False
+1172,2026,23,rafael-camara,haas,ferrari,51,15.0,FIN,18.0,57.0,0.0,,False
+1172,2026,23,fernando-alonso,aston-martin,honda,14,16.0,FIN,19.0,57.0,0.0,,False
+1172,2026,23,alexander-albon,williams,mercedes,23,17.0,FIN,17.0,57.0,0.0,,False
+1172,2026,23,lance-stroll,aston-martin,honda,18,18.0,FIN,20.0,57.0,0.0,,False
+1172,2026,23,sergio-perez,cadillac,ferrari,11,19.0,FIN,22.0,56.0,0.0,,False
+1172,2026,23,gabriel-bortoleto,audi,audi,5,,DNF,16.0,36.0,0.0,Hydraulics,False
+1172,2026,23,valtteri-bottas,cadillac,ferrari,77,,DNF,21.0,23.0,0.0,Hydraulics,False
+1172,2026,23,arvid-lindblad,racing-bulls,red-bull-ford,41,,DNF,9.0,0.0,0.0,Collision,False
