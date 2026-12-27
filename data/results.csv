@@ -8,8 +8,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1,1950,1,cuth-harrison,era,era,11,7.0,FIN,15.0,67.0,0.0,,False
 1,1950,1,philippe-etancelin,talbot-lago,talbot-lago,16,8.0,FIN,14.0,65.0,0.0,,False
 1,1950,1,david-hampshire,maserati,maserati,6,9.0,FIN,16.0,64.0,0.0,,False
-1,1950,1,joe-fry,maserati,maserati,10,10.0,FIN,20.0,64.0,0.0,,False
-1,1950,1,brian-shawe-taylor,maserati,maserati,10,10.0,FIN,,,0.0,,True
+1,1950,1,joe-fry,maserati,maserati,10,10.0,FIN,20.0,45.0,0.0,,True
+1,1950,1,brian-shawe-taylor,maserati,maserati,10,10.0,FIN,,19.0,0.0,,True
 1,1950,1,johnny-claes,talbot-lago,talbot-lago,18,11.0,FIN,21.0,64.0,0.0,,False
 1,1950,1,juan-manuel-fangio,alfa-romeo,alfa-romeo,1,,DNF,3.0,62.0,0.0,Oil pipe,False
 1,1950,1,joe-kelly,alta,alta,23,,NC,19.0,57.0,0.0,,False
@@ -19,8 +19,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1,1950,1,emmanuel-de-graffenried,maserati,maserati,20,,DNF,8.0,36.0,0.0,Engine,False
 1,1950,1,louis-chiron,maserati,maserati,19,,DNF,11.0,24.0,0.0,Clutch,False
 1,1950,1,eugene-martin,talbot-lago,talbot-lago,17,,DNF,7.0,8.0,0.0,Oil pressure,False
-1,1950,1,peter-walker,era,era,9,,DNF,10.0,5.0,0.0,Gearbox,False
-1,1950,1,tony-rolt,era,era,9,,DNF,,,0.0,,True
+1,1950,1,peter-walker,era,era,9,,DNF,10.0,2.0,0.0,Gearbox,True
+1,1950,1,tony-rolt,era,era,9,,DNF,,3.0,0.0,,True
 1,1950,1,leslie-johnson,era,era,8,,DNF,12.0,2.0,0.0,Compressor,False
 2,1950,2,juan-manuel-fangio,alfa-romeo,alfa-romeo,34,1.0,FIN,1.0,100.0,9.0,,False
 2,1950,2,alberto-ascari,ferrari,ferrari,40,2.0,FIN,7.0,99.0,6.0,,False
@@ -47,8 +47,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 3,1950,3,bill-holland,deidt,offenhauser,3,2.0,FIN,10.0,137.0,6.0,,False
 3,1950,3,mauri-rose,deidt,offenhauser,31,3.0,FIN,3.0,137.0,4.0,,False
 3,1950,3,cecil-green,kurtis-kraft,offenhauser,54,4.0,FIN,12.0,137.0,3.0,,False
-3,1950,3,joie-chitwood,kurtis-kraft,offenhauser,17,5.0,FIN,9.0,136.0,1.0,,False
-3,1950,3,tony-bettenhausen,kurtis-kraft,offenhauser,17,5.0,FIN,,,1.0,,True
+3,1950,3,joie-chitwood,kurtis-kraft,offenhauser,17,5.0,FIN,9.0,82.0,1.0,,True
+3,1950,3,tony-bettenhausen,kurtis-kraft,offenhauser,17,5.0,FIN,,54.0,1.0,,True
 3,1950,3,lee-wallard,moore,offenhauser,8,6.0,FIN,23.0,136.0,0.0,,False
 3,1950,3,walt-faulkner,kurtis-kraft,offenhauser,98,7.0,FIN,1.0,135.0,0.0,,False
 3,1950,3,george-connor,lesovsky,offenhauser,5,8.0,FIN,4.0,135.0,0.0,,False
@@ -68,11 +68,11 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 3,1950,3,walt-ader,rae,offenhauser,27,22.0,FIN,29.0,123.0,0.0,,False
 3,1950,3,jackie-holmes,olson,offenhauser,77,23.0,FIN,30.0,123.0,0.0,Spun off,False
 3,1950,3,jim-rathmann,wetteroth,offenhauser,76,24.0,FIN,28.0,122.0,0.0,,False
-3,1950,3,henry-banks,maserati,offenhauser,12,25.0,FIN,21.0,112.0,0.0,Oil line,False
-3,1950,3,fred-agabashian,maserati,offenhauser,12,25.0,FIN,,,0.0,,True
+3,1950,3,henry-banks,maserati,offenhauser,12,25.0,FIN,21.0,71.0,0.0,Oil line,True
+3,1950,3,fred-agabashian,maserati,offenhauser,12,25.0,FIN,,41.0,0.0,,True
 3,1950,3,bill-schindler,snowberger,offenhauser,67,26.0,FIN,22.0,111.0,0.0,Transmission,False
-3,1950,3,bayliss-levrett,adams,offenhauser,24,27.0,FIN,17.0,108.0,0.0,Oil pressure,False
-3,1950,3,bill-cantrell,adams,offenhauser,24,27.0,FIN,,,0.0,,True
+3,1950,3,bayliss-levrett,adams,offenhauser,24,27.0,FIN,17.0,105.0,0.0,Oil pressure,True
+3,1950,3,bill-cantrell,adams,offenhauser,24,27.0,FIN,,3.0,0.0,,True
 3,1950,3,fred-agabashian,kurtis-kraft,offenhauser,28,28.0,FIN,2.0,64.0,0.0,Oil leak,False
 3,1950,3,jimmy-jackson,kurtis-kraft,cummins,61,29.0,FIN,32.0,52.0,0.0,Compressor,False
 3,1950,3,sam-hanks,kurtis-kraft,offenhauser,23,30.0,FIN,25.0,42.0,0.0,Oil pressure,False
@@ -115,10 +115,10 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 6,1950,6,luigi-fagioli,alfa-romeo,alfa-romeo,4,2.0,FIN,3.0,64.0,6.0,,False
 6,1950,6,peter-whitehead,ferrari,ferrari,14,3.0,FIN,19.0,61.0,4.0,,False
 6,1950,6,robert-manzon,simca-gordini,gordini,44,4.0,FIN,13.0,61.0,3.0,,False
-6,1950,6,philippe-etancelin,talbot-lago,talbot-lago,16,5.0,FIN,4.0,59.0,1.0,,False
-6,1950,6,eugene-chaboud,talbot-lago,talbot-lago,16,5.0,FIN,,,1.0,,True
-6,1950,6,charles-pozzi,talbot-lago,talbot-lago,26,6.0,FIN,16.0,56.0,0.0,,False
-6,1950,6,louis-rosier,talbot-lago,talbot-lago,26,6.0,FIN,,,0.0,,True
+6,1950,6,philippe-etancelin,talbot-lago,talbot-lago,16,5.0,FIN,4.0,26.0,1.0,,True
+6,1950,6,eugene-chaboud,talbot-lago,talbot-lago,16,5.0,FIN,,33.0,1.0,,True
+6,1950,6,charles-pozzi,talbot-lago,talbot-lago,26,6.0,FIN,16.0,14.0,0.0,,True
+6,1950,6,louis-rosier,talbot-lago,talbot-lago,26,6.0,FIN,,42.0,0.0,,True
 6,1950,6,nino-farina,alfa-romeo,alfa-romeo,2,7.0,FIN,2.0,55.0,0.0,Fuel pump,False
 6,1950,6,yves-giraud-cabantous,talbot-lago,talbot-lago,18,8.0,FIN,5.0,52.0,0.0,,False
 6,1950,6,pierre-levegh,talbot-lago,talbot-lago,22,,DNF,9.0,37.0,0.0,Engine,False
@@ -133,8 +133,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 6,1950,6,jose-froilan-gonzalez,maserati,maserati,36,,DNF,8.0,4.0,0.0,Engine,False
 6,1950,6,eugene-chaboud,talbot-lago,talbot-lago,24,,DNS,,,0.0,Practice only,False
 7,1950,7,nino-farina,alfa-romeo,alfa-romeo,10,1.0,FIN,3.0,80.0,8.0,,False
-7,1950,7,dorino-serafini,ferrari,ferrari,48,2.0,FIN,6.0,80.0,3.0,,False
-7,1950,7,alberto-ascari,ferrari,ferrari,48,2.0,FIN,,,3.0,,True
+7,1950,7,dorino-serafini,ferrari,ferrari,48,2.0,FIN,6.0,47.0,3.0,,True
+7,1950,7,alberto-ascari,ferrari,ferrari,48,2.0,FIN,,33.0,3.0,,True
 7,1950,7,luigi-fagioli,alfa-romeo,alfa-romeo,36,3.0,FIN,5.0,80.0,4.0,,False
 7,1950,7,louis-rosier,talbot-lago,talbot-lago,58,4.0,FIN,13.0,75.0,3.0,,False
 7,1950,7,philippe-etancelin,talbot-lago,talbot-lago,24,5.0,FIN,16.0,75.0,2.0,,False
@@ -145,8 +145,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 7,1950,7,raymond-sommer,talbot-lago,talbot-lago,12,,DNF,8.0,48.0,0.0,Gearbox,False
 7,1950,7,guy-mairesse,talbot-lago,talbot-lago,40,,DNF,11.0,42.0,0.0,Oil pipe,False
 7,1950,7,franco-rol,maserati,maserati,4,,DNF,9.0,39.0,0.0,Retirement,False
-7,1950,7,piero-taruffi,alfa-romeo,alfa-romeo,60,,DNF,7.0,34.0,0.0,Engine,False
-7,1950,7,juan-manuel-fangio,alfa-romeo,alfa-romeo,60,,DNF,,,0.0,,True
+7,1950,7,piero-taruffi,alfa-romeo,alfa-romeo,60,,DNF,7.0,25.0,0.0,Engine,True
+7,1950,7,juan-manuel-fangio,alfa-romeo,alfa-romeo,60,,DNF,,9.0,0.0,,True
 7,1950,7,pierre-levegh,talbot-lago,talbot-lago,56,,DNF,20.0,29.0,0.0,Gearbox,False
 7,1950,7,juan-manuel-fangio,alfa-romeo,alfa-romeo,18,,DNF,1.0,23.0,1.0,Gearbox,False
 7,1950,7,johnny-claes,talbot-lago,talbot-lago,2,,DNF,22.0,22.0,0.0,Overheating,False
@@ -184,8 +184,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 8,1951,1,peter-hirt,veritas,veritas,52,,DNF,16.0,0.0,0.0,Fuel system,False
 9,1951,2,lee-wallard,kurtis-kraft,offenhauser,99,1.0,FIN,2.0,200.0,9.0,,False
 9,1951,2,mike-nazaruk,kurtis-kraft,offenhauser,83,2.0,FIN,7.0,200.0,6.0,,False
-9,1951,2,jack-mcgrath,kurtis-kraft,offenhauser,9,3.0,FIN,3.0,200.0,2.0,,False
-9,1951,2,manny-ayulo,kurtis-kraft,offenhauser,9,3.0,FIN,,,2.0,,True
+9,1951,2,jack-mcgrath,kurtis-kraft,offenhauser,9,3.0,FIN,3.0,100.0,2.0,,True
+9,1951,2,manny-ayulo,kurtis-kraft,offenhauser,9,3.0,FIN,,100.0,2.0,,True
 9,1951,2,andy-linden,sherman,offenhauser,57,4.0,FIN,31.0,200.0,3.0,,False
 9,1951,2,bobby-ball,schroeder,offenhauser,52,5.0,FIN,29.0,200.0,2.0,,False
 9,1951,2,henry-banks,moore,offenhauser,1,6.0,FIN,17.0,200.0,0.0,,False
@@ -229,10 +229,10 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 10,1951,3,consalvo-sanesi,alfa-romeo,alfa-romeo,6,,DNF,6.0,11.0,0.0,Radiator,False
 10,1951,3,piero-taruffi,ferrari,ferrari,12,,DNF,5.0,8.0,0.0,Transmission,False
 10,1951,3,philippe-etancelin,talbot-lago,talbot-lago,20,,DNF,10.0,0.0,0.0,Transmission,False
-11,1951,4,luigi-fagioli,alfa-romeo,alfa-romeo,8,1.0,FIN,7.0,77.0,4.0,,False
-11,1951,4,juan-manuel-fangio,alfa-romeo,alfa-romeo,8,1.0,FIN,,,5.0,,True
-11,1951,4,jose-froilan-gonzalez,ferrari,ferrari,14,2.0,FIN,6.0,77.0,3.0,,False
-11,1951,4,alberto-ascari,ferrari,ferrari,14,2.0,FIN,,,3.0,,True
+11,1951,4,luigi-fagioli,alfa-romeo,alfa-romeo,8,1.0,FIN,7.0,20.0,4.0,,True
+11,1951,4,juan-manuel-fangio,alfa-romeo,alfa-romeo,8,1.0,FIN,,57.0,5.0,,True
+11,1951,4,jose-froilan-gonzalez,ferrari,ferrari,14,2.0,FIN,6.0,35.0,3.0,,True
+11,1951,4,alberto-ascari,ferrari,ferrari,14,2.0,FIN,,42.0,3.0,,True
 11,1951,4,luigi-villoresi,ferrari,ferrari,10,3.0,FIN,4.0,74.0,4.0,,False
 11,1951,4,reg-parnell,ferrari,ferrari,26,4.0,FIN,9.0,73.0,3.0,,False
 11,1951,4,nino-farina,alfa-romeo,alfa-romeo,2,5.0,FIN,2.0,73.0,2.0,,False
@@ -241,8 +241,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 11,1951,4,eugene-chaboud,talbot-lago,talbot-lago,44,8.0,FIN,14.0,69.0,0.0,,False
 11,1951,4,guy-mairesse,talbot-lago,talbot-lago,48,9.0,FIN,19.0,66.0,0.0,,False
 11,1951,4,consalvo-sanesi,alfa-romeo,alfa-romeo,6,10.0,FIN,5.0,58.0,0.0,,False
-11,1951,4,juan-manuel-fangio,alfa-romeo,alfa-romeo,4,11.0,FIN,1.0,55.0,0.0,,False
-11,1951,4,luigi-fagioli,alfa-romeo,alfa-romeo,4,11.0,FIN,,,0.0,,True
+11,1951,4,juan-manuel-fangio,alfa-romeo,alfa-romeo,4,11.0,FIN,1.0,15.0,0.0,,True
+11,1951,4,luigi-fagioli,alfa-romeo,alfa-romeo,4,11.0,FIN,,40.0,0.0,,True
 11,1951,4,johnny-claes,talbot-lago,talbot-lago,28,,DNF,12.0,54.0,0.0,Accident,False
 11,1951,4,louis-rosier,talbot-lago,talbot-lago,40,,DNF,13.0,43.0,0.0,Transmission,False
 11,1951,4,philippe-etancelin,talbot-lago,talbot-lago,38,,DNF,10.0,37.0,0.0,Engine,False
@@ -300,8 +300,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 13,1951,6,david-murray,maserati,maserati,89,,DNS,,,0.0,Engine,False
 14,1951,7,alberto-ascari,ferrari,ferrari,2,1.0,FIN,3.0,80.0,8.0,,False
 14,1951,7,jose-froilan-gonzalez,ferrari,ferrari,6,2.0,FIN,4.0,80.0,6.0,,False
-14,1951,7,felice-bonetto,alfa-romeo,alfa-romeo,40,3.0,FIN,7.0,79.0,2.0,,False
-14,1951,7,nino-farina,alfa-romeo,alfa-romeo,40,3.0,FIN,,,3.0,,True
+14,1951,7,felice-bonetto,alfa-romeo,alfa-romeo,40,3.0,FIN,7.0,29.0,2.0,,True
+14,1951,7,nino-farina,alfa-romeo,alfa-romeo,40,3.0,FIN,,50.0,3.0,,True
 14,1951,7,luigi-villoresi,ferrari,ferrari,4,4.0,FIN,5.0,79.0,3.0,,False
 14,1951,7,piero-taruffi,ferrari,ferrari,8,5.0,FIN,6.0,78.0,2.0,,False
 14,1951,7,andre-simon,simca-gordini,gordini,48,6.0,FIN,11.0,74.0,0.0,,False
@@ -352,8 +352,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 16,1952,1,peter-hirt,ferrari,ferrari,44,7.0,FIN,19.0,56.0,0.0,,False
 16,1952,1,eric-brandon,cooper,bristol,24,8.0,FIN,17.0,55.0,0.0,,False
 16,1952,1,birabongse-bhanudej,gordini,gordini,10,,DNF,11.0,52.0,0.0,Engine,False
-16,1952,1,andre-simon,ferrari,ferrari,32,,DNF,4.0,51.0,0.0,Magneto,False
-16,1952,1,nino-farina,ferrari,ferrari,32,,DNF,,,0.0,,True
+16,1952,1,andre-simon,ferrari,ferrari,32,,DNF,4.0,22.0,0.0,Magneto,True
+16,1952,1,nino-farina,ferrari,ferrari,32,,DNF,,29.0,0.0,,True
 16,1952,1,harry-schell,maserati,plate,40,,DNF,18.0,31.0,0.0,Engine,False
 16,1952,1,stirling-moss,hwm,alta,46,,DNF,9.0,24.0,0.0,Withdrew,False
 16,1952,1,lance-macklin,hwm,alta,20,,DNF,12.0,24.0,0.0,Withdrew,False
@@ -431,13 +431,13 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 19,1952,4,philippe-etancelin,maserati,maserati,28,8.0,FIN,18.0,70.0,0.0,,False
 19,1952,4,lance-macklin,hwm,alta,20,9.0,FIN,14.0,70.0,0.0,,False
 19,1952,4,yves-giraud-cabantous,hwm,alta,24,10.0,FIN,10.0,68.0,0.0,,False
-19,1952,4,rudi-fischer,ferrari,ferrari,36,11.0,FIN,17.0,66.0,0.0,,False
-19,1952,4,peter-hirt,ferrari,ferrari,36,11.0,FIN,,,0.0,,True
+19,1952,4,rudi-fischer,ferrari,ferrari,36,11.0,FIN,17.0,33.0,0.0,,True
+19,1952,4,peter-hirt,ferrari,ferrari,36,11.0,FIN,,33.0,0.0,,True
 19,1952,4,franco-comotti,ferrari,ferrari,38,12.0,FIN,16.0,63.0,0.0,,False
 19,1952,4,birabongse-bhanudej,gordini,gordini,6,,DNF,7.0,56.0,0.0,Axle,False
 19,1952,4,mike-hawthorn,cooper,bristol,42,,DNF,15.0,51.0,0.0,Ignition,False
-19,1952,4,emmanuel-de-graffenried,maserati,plate,16,,DNF,12.0,34.0,0.0,Brakes,False
-19,1952,4,harry-schell,maserati,plate,16,,DNF,,,0.0,,True
+19,1952,4,emmanuel-de-graffenried,maserati,plate,16,,DNF,12.0,20.0,0.0,Brakes,True
+19,1952,4,harry-schell,maserati,plate,16,,DNF,,14.0,0.0,,True
 19,1952,4,peter-whitehead,alta,alta,26,,DNF,13.0,26.0,0.0,Clutch,False
 19,1952,4,louis-rosier,ferrari,ferrari,14,,DNF,9.0,17.0,0.0,Engine,False
 19,1952,4,johnny-claes,simca-gordini,gordini,32,,DNF,20.0,15.0,0.0,Engine,False
@@ -518,8 +518,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 22,1952,7,maurice-trintignant,gordini,gordini,12,6.0,FIN,5.0,87.0,0.0,,False
 22,1952,7,duncan-hamilton,hwm,alta,28,7.0,FIN,10.0,85.0,0.0,,False
 22,1952,7,lance-macklin,hwm,alta,26,8.0,FIN,9.0,84.0,0.0,,False
-22,1952,7,chico-landi,maserati,maserati,16,9.0,FIN,16.0,83.0,0.0,,False
-22,1952,7,jan-flinterman,maserati,maserati,16,9.0,FIN,,,0.0,,True
+22,1952,7,chico-landi,maserati,maserati,16,9.0,FIN,16.0,43.0,0.0,,True
+22,1952,7,jan-flinterman,maserati,maserati,16,9.0,FIN,,40.0,0.0,,True
 22,1952,7,ken-wharton,frazer-nash,bristol,34,,DNF,7.0,76.0,0.0,Wheel bearing,False
 22,1952,7,stirling-moss,era,bristol,36,,DNF,18.0,73.0,0.0,Engine,False
 22,1952,7,dries-van-der-lof,hwm,alta,30,,NC,14.0,70.0,0.0,,False
@@ -570,8 +570,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 24,1953,1,mike-hawthorn,ferrari,ferrari,16,4.0,FIN,6.0,96.0,3.0,,False
 24,1953,1,oscar-alfredo-galvez,maserati,maserati,8,5.0,FIN,9.0,96.0,2.0,,False
 24,1953,1,jean-behra,gordini,gordini,30,6.0,FIN,11.0,94.0,0.0,,False
-24,1953,1,maurice-trintignant,gordini,gordini,28,7.0,FIN,7.0,91.0,0.0,,False
-24,1953,1,harry-schell,gordini,gordini,28,7.0,FIN,,,0.0,,True
+24,1953,1,maurice-trintignant,gordini,gordini,28,7.0,FIN,7.0,50.0,0.0,,True
+24,1953,1,harry-schell,gordini,gordini,28,7.0,FIN,,41.0,0.0,,True
 24,1953,1,john-barber,cooper,bristol,22,8.0,FIN,16.0,90.0,0.0,,False
 24,1953,1,alan-brown,cooper,bristol,20,9.0,FIN,12.0,87.0,0.0,,False
 24,1953,1,robert-manzon,gordini,gordini,26,,DNF,8.0,67.0,0.0,Wheel,False
@@ -583,41 +583,41 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 24,1953,1,adolfo-schwelm-cruz,cooper,bristol,24,,DNF,13.0,20.0,0.0,Wheel,False
 25,1953,2,bill-vukovich,kurtis-kraft,offenhauser,14,1.0,FIN,1.0,200.0,9.0,,False
 25,1953,2,art-cross,kurtis-kraft,offenhauser,16,2.0,FIN,12.0,200.0,6.0,,False
-25,1953,2,sam-hanks,kurtis-kraft,offenhauser,3,3.0,FIN,9.0,200.0,2.0,,False
-25,1953,2,duane-carter,kurtis-kraft,offenhauser,3,3.0,FIN,,,2.0,,True
-25,1953,2,fred-agabashian,kurtis-kraft,offenhauser,59,4.0,FIN,2.0,200.0,1.5,,False
-25,1953,2,paul-russo,kurtis-kraft,offenhauser,59,4.0,FIN,,,1.5,,True
+25,1953,2,sam-hanks,kurtis-kraft,offenhauser,3,3.0,FIN,9.0,151.0,2.0,,True
+25,1953,2,duane-carter,kurtis-kraft,offenhauser,3,3.0,FIN,,49.0,2.0,,True
+25,1953,2,fred-agabashian,kurtis-kraft,offenhauser,59,4.0,FIN,2.0,104.0,1.5,,True
+25,1953,2,paul-russo,kurtis-kraft,offenhauser,59,4.0,FIN,,96.0,1.5,,True
 25,1953,2,jack-mcgrath,kurtis-kraft,offenhauser,5,5.0,FIN,3.0,200.0,2.0,,False
 25,1953,2,jimmy-daywalt,kurtis-kraft,offenhauser,48,6.0,FIN,21.0,200.0,0.0,,False
-25,1953,2,jim-rathmann,kurtis-kraft,offenhauser,2,7.0,FIN,25.0,200.0,0.0,,False
-25,1953,2,eddie-johnson,kurtis-kraft,offenhauser,2,7.0,FIN,,,0.0,,True
+25,1953,2,jim-rathmann,kurtis-kraft,offenhauser,2,7.0,FIN,25.0,112.0,0.0,,True
+25,1953,2,eddie-johnson,kurtis-kraft,offenhauser,2,7.0,FIN,,88.0,0.0,,True
 25,1953,2,ernie-mccoy,stevens,offenhauser,12,8.0,FIN,20.0,200.0,0.0,,False
-25,1953,2,tony-bettenhausen,kuzma,offenhauser,98,9.0,FIN,6.0,196.0,0.0,Accident,False
-25,1953,2,chuck-stevenson,kuzma,offenhauser,98,9.0,FIN,,,0.0,,True
-25,1953,2,gene-hartley,kuzma,offenhauser,98,9.0,FIN,,,0.0,,True
+25,1953,2,tony-bettenhausen,kuzma,offenhauser,98,9.0,FIN,6.0,115.0,0.0,Accident,True
+25,1953,2,chuck-stevenson,kuzma,offenhauser,98,9.0,FIN,,44.0,0.0,,True
+25,1953,2,gene-hartley,kuzma,offenhauser,98,9.0,FIN,,37.0,0.0,,True
 25,1953,2,jimmy-davies,kurtis-kraft,offenhauser,53,10.0,FIN,32.0,193.0,0.0,,False
 25,1953,2,duke-nalon,kurtis-kraft,novi,9,11.0,FIN,26.0,191.0,0.0,Accident,False
-25,1953,2,carl-scarborough,kurtis-kraft,offenhauser,73,12.0,FIN,19.0,190.0,0.0,,False
-25,1953,2,bob-scott,kurtis-kraft,offenhauser,73,12.0,FIN,,,0.0,,True
+25,1953,2,carl-scarborough,kurtis-kraft,offenhauser,73,12.0,FIN,19.0,69.0,0.0,,True
+25,1953,2,bob-scott,kurtis-kraft,offenhauser,73,12.0,FIN,,121.0,0.0,,True
 25,1953,2,manny-ayulo,kuzma,offenhauser,88,13.0,FIN,4.0,184.0,0.0,Engine,False
 25,1953,2,jimmy-bryan,schroeder,offenhauser,8,14.0,FIN,31.0,183.0,0.0,,False
-25,1953,2,bill-holland,kurtis-kraft,offenhauser,49,15.0,FIN,28.0,177.0,0.0,Magneto,False
-25,1953,2,jim-rathmann,kurtis-kraft,offenhauser,49,15.0,FIN,,,0.0,,True
-25,1953,2,rodger-ward,kurtis-kraft,offenhauser,92,16.0,FIN,10.0,177.0,0.0,Axle,False
-25,1953,2,andy-linden,kurtis-kraft,offenhauser,92,16.0,FIN,,,0.0,,True
-25,1953,2,duke-dinsmore,kurtis-kraft,offenhauser,92,16.0,FIN,,,0.0,,True
-25,1953,2,walt-faulkner,kurtis-kraft,offenhauser,23,17.0,FIN,14.0,176.0,0.0,,False
-25,1953,2,johnny-mantz,kurtis-kraft,offenhauser,23,17.0,FIN,,,0.0,,True
+25,1953,2,bill-holland,kurtis-kraft,offenhauser,49,15.0,FIN,28.0,141.0,0.0,Magneto,True
+25,1953,2,jim-rathmann,kurtis-kraft,offenhauser,49,15.0,FIN,,36.0,0.0,,True
+25,1953,2,rodger-ward,kurtis-kraft,offenhauser,92,16.0,FIN,10.0,138.0,0.0,Axle,True
+25,1953,2,andy-linden,kurtis-kraft,offenhauser,92,16.0,FIN,,29.0,0.0,,True
+25,1953,2,duke-dinsmore,kurtis-kraft,offenhauser,92,16.0,FIN,,10.0,0.0,,True
+25,1953,2,walt-faulkner,kurtis-kraft,offenhauser,23,17.0,FIN,14.0,134.0,0.0,,True
+25,1953,2,johnny-mantz,kurtis-kraft,offenhauser,23,17.0,FIN,,42.0,0.0,,True
 25,1953,2,marshall-teague,kurtis-kraft,offenhauser,22,18.0,FIN,22.0,169.0,0.0,Oil leak,False
-25,1953,2,spider-webb,kurtis-kraft,offenhauser,62,19.0,FIN,18.0,166.0,0.0,Oil leak,False
-25,1953,2,johnny-thomson,kurtis-kraft,offenhauser,62,19.0,FIN,,,0.0,,True
-25,1953,2,jackie-holmes,kurtis-kraft,offenhauser,62,19.0,FIN,,,0.0,,True
+25,1953,2,spider-webb,kurtis-kraft,offenhauser,62,19.0,FIN,18.0,112.0,0.0,Oil leak,True
+25,1953,2,johnny-thomson,kurtis-kraft,offenhauser,62,19.0,FIN,,45.0,0.0,,True
+25,1953,2,jackie-holmes,kurtis-kraft,offenhauser,62,19.0,FIN,,9.0,0.0,,True
 25,1953,2,bob-sweikert,kuzma,offenhauser,51,20.0,FIN,29.0,151.0,0.0,Suspension,False
 25,1953,2,mike-nazaruk,turner,offenhauser,83,21.0,FIN,23.0,146.0,0.0,Transmission,False
 25,1953,2,pat-flaherty,kurtis-kraft,offenhauser,77,22.0,FIN,24.0,115.0,0.0,Accident,False
-25,1953,2,jerry-hoyt,kurtis-kraft,offenhauser,55,23.0,FIN,7.0,107.0,0.0,Overheating,False
-25,1953,2,chuck-stevenson,kurtis-kraft,offenhauser,55,23.0,FIN,,,0.0,,True
-25,1953,2,andy-linden,kurtis-kraft,offenhauser,55,23.0,FIN,,,0.0,,True
+25,1953,2,jerry-hoyt,kurtis-kraft,offenhauser,55,23.0,FIN,7.0,82.0,0.0,Overheating,True
+25,1953,2,chuck-stevenson,kurtis-kraft,offenhauser,55,23.0,FIN,,13.0,0.0,,True
+25,1953,2,andy-linden,kurtis-kraft,offenhauser,55,23.0,FIN,,12.0,0.0,,True
 25,1953,2,duane-carter,lesovsky,offenhauser,4,24.0,FIN,27.0,94.0,0.0,Ignition,False
 25,1953,2,paul-russo,kurtis-kraft,offenhauser,7,25.0,FIN,17.0,89.0,0.0,Magneto,False
 25,1953,2,johnnie-parsons,kurtis-kraft,offenhauser,21,26.0,FIN,8.0,86.0,0.0,Engine,False
@@ -630,8 +630,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 25,1953,2,andy-linden,stevens,offenhauser,32,33.0,FIN,5.0,3.0,0.0,Accident,False
 26,1953,3,alberto-ascari,ferrari,ferrari,2,1.0,FIN,1.0,90.0,8.0,,False
 26,1953,3,nino-farina,ferrari,ferrari,6,2.0,FIN,3.0,90.0,6.0,,False
-26,1953,3,felice-bonetto,maserati,maserati,16,3.0,FIN,13.0,89.0,2.0,,False
-26,1953,3,jose-froilan-gonzalez,maserati,maserati,16,3.0,FIN,,,2.0,,True
+26,1953,3,felice-bonetto,maserati,maserati,16,3.0,FIN,13.0,25.0,2.0,,True
+26,1953,3,jose-froilan-gonzalez,maserati,maserati,16,3.0,FIN,,64.0,2.0,,True
 26,1953,3,mike-hawthorn,ferrari,ferrari,8,4.0,FIN,6.0,89.0,3.0,,False
 26,1953,3,emmanuel-de-graffenried,maserati,maserati,18,5.0,FIN,7.0,88.0,2.0,,False
 26,1953,3,maurice-trintignant,gordini,gordini,24,6.0,FIN,12.0,87.0,0.0,,False
@@ -660,8 +660,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 27,1953,4,fred-wacker,gordini,gordini,38,9.0,FIN,15.0,32.0,0.0,,False
 27,1953,4,paul-frere,hwm,alta,24,10.0,FIN,11.0,30.0,0.0,,False
 27,1953,4,andre-pilette,connaught,lea-francis,40,11.0,FIN,18.0,29.0,0.0,,False
-27,1953,4,johnny-claes,maserati,maserati,6,,DNF,10.0,35.0,0.0,Accident,False
-27,1953,4,juan-manuel-fangio,maserati,maserati,6,,DNF,,,0.0,,True
+27,1953,4,johnny-claes,maserati,maserati,6,,DNF,10.0,13.0,0.0,Accident,True
+27,1953,4,juan-manuel-fangio,maserati,maserati,6,,DNF,,22.0,0.0,,True
 27,1953,4,lance-macklin,hwm,alta,22,,DNF,17.0,19.0,0.0,Engine,False
 27,1953,4,nino-farina,ferrari,ferrari,12,,DNF,4.0,16.0,0.0,Engine,False
 27,1953,4,juan-manuel-fangio,maserati,maserati,4,,DNF,1.0,13.0,0.0,Engine,False
@@ -733,8 +733,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 30,1953,7,emmanuel-de-graffenried,maserati,maserati,17,5.0,FIN,11.0,17.0,2.0,,False
 30,1953,7,stirling-moss,cooper,alta,19,6.0,FIN,12.0,17.0,0.0,,False
 30,1953,7,jacques-swaters,ferrari,ferrari,18,7.0,FIN,19.0,17.0,0.0,,False
-30,1953,7,alberto-ascari,ferrari,ferrari,1,8.0,FIN,1.0,17.0,0.0,,False
-30,1953,7,luigi-villoresi,ferrari,ferrari,1,8.0,FIN,,,0.0,,True
+30,1953,7,alberto-ascari,ferrari,ferrari,1,8.0,FIN,1.0,9.0,0.0,,True
+30,1953,7,luigi-villoresi,ferrari,ferrari,1,8.0,FIN,,8.0,0.0,,True
 30,1953,7,hans-herrmann,veritas,veritas,31,9.0,FIN,14.0,17.0,0.0,,False
 30,1953,7,louis-rosier,ferrari,ferrari,20,10.0,FIN,22.0,17.0,0.0,,False
 30,1953,7,rodney-nuckey,cooper,bristol,40,11.0,FIN,20.0,16.0,0.0,,False
@@ -743,8 +743,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 30,1953,7,rudolf-krause,greifzu,bmw,36,14.0,FIN,26.0,16.0,0.0,,False
 30,1953,7,ernst-klodwig,heck,bmw,37,15.0,FIN,32.0,15.0,0.0,,False
 30,1953,7,wolfgang-seidel,veritas,veritas,22,16.0,FIN,29.0,14.0,0.0,,False
-30,1953,7,luigi-villoresi,ferrari,ferrari,4,,DNF,6.0,15.0,0.0,Engine,False
-30,1953,7,alberto-ascari,ferrari,ferrari,4,,DNF,,,1.0,,True
+30,1953,7,luigi-villoresi,ferrari,ferrari,4,,DNF,6.0,10.0,0.0,Engine,True
+30,1953,7,alberto-ascari,ferrari,ferrari,4,,DNF,,5.0,1.0,,True
 30,1953,7,alan-brown,cooper,bristol,38,,DNF,17.0,15.0,0.0,Engine,False
 30,1953,7,onofre-marimon,maserati,maserati,8,,DNF,8.0,13.0,0.0,Suspension,False
 30,1953,7,johnny-claes,connaught,lea-francis,12,,DNF,25.0,12.0,0.0,Engine,False
@@ -766,8 +766,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 31,1953,8,alberto-ascari,ferrari,ferrari,46,1.0,FIN,2.0,65.0,9.0,,False
 31,1953,8,nino-farina,ferrari,ferrari,24,2.0,FIN,3.0,65.0,6.0,,False
 31,1953,8,mike-hawthorn,ferrari,ferrari,26,3.0,FIN,7.0,65.0,4.0,,False
-31,1953,8,juan-manuel-fangio,maserati,maserati,32,4.0,FIN,1.0,64.0,1.5,,False
-31,1953,8,felice-bonetto,maserati,maserati,32,4.0,FIN,,,1.5,,True
+31,1953,8,juan-manuel-fangio,maserati,maserati,32,4.0,FIN,1.0,12.0,1.5,,True
+31,1953,8,felice-bonetto,maserati,maserati,32,4.0,FIN,,52.0,1.5,,True
 31,1953,8,hermann-lang,maserati,maserati,34,5.0,FIN,11.0,62.0,2.0,,False
 31,1953,8,luigi-villoresi,ferrari,ferrari,28,6.0,FIN,6.0,62.0,0.0,,False
 31,1953,8,ken-wharton,cooper,bristol,20,7.0,FIN,9.0,62.0,0.0,,False
@@ -778,8 +778,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 31,1953,8,onofre-marimon,maserati,maserati,36,,DNF,5.0,46.0,0.0,Engine,False
 31,1953,8,maurice-trintignant,gordini,gordini,8,,DNF,4.0,43.0,0.0,Axle,False
 31,1953,8,jean-behra,gordini,gordini,6,,DNF,12.0,37.0,0.0,Oil pressure,False
-31,1953,8,felice-bonetto,maserati,maserati,30,,DNF,10.0,29.0,0.0,Engine,False
-31,1953,8,juan-manuel-fangio,maserati,maserati,30,,DNF,,,0.0,,True
+31,1953,8,felice-bonetto,maserati,maserati,30,,DNF,10.0,12.0,0.0,Engine,True
+31,1953,8,juan-manuel-fangio,maserati,maserati,30,,DNF,,17.0,0.0,,True
 31,1953,8,lance-macklin,hwm,alta,16,,DNF,15.0,29.0,0.0,Engine,False
 31,1953,8,peter-hirt,ferrari,ferrari,38,,DNF,17.0,17.0,0.0,Engine,False
 31,1953,8,paul-frere,hwm,alta,14,,DNF,16.0,1.0,0.0,Engine,False
@@ -794,8 +794,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 32,1953,9,mike-hawthorn,ferrari,ferrari,8,4.0,FIN,6.0,79.0,3.0,,False
 32,1953,9,maurice-trintignant,gordini,gordini,36,5.0,FIN,8.0,79.0,2.0,,False
 32,1953,9,roberto-mieres,gordini,gordini,40,6.0,FIN,16.0,77.0,0.0,,False
-32,1953,9,sergio-mantovani,maserati,maserati,56,7.0,FIN,12.0,76.0,0.0,,False
-32,1953,9,luigi-musso,maserati,maserati,56,7.0,FIN,,,0.0,,True
+32,1953,9,sergio-mantovani,maserati,maserati,56,7.0,FIN,12.0,38.0,0.0,,True
+32,1953,9,luigi-musso,maserati,maserati,56,7.0,FIN,,38.0,0.0,,True
 32,1953,9,umberto-maglioli,ferrari,ferrari,10,8.0,FIN,11.0,75.0,0.0,,False
 32,1953,9,harry-schell,gordini,gordini,38,9.0,FIN,15.0,75.0,0.0,,False
 32,1953,9,louis-chiron,osca,osca,32,10.0,FIN,25.0,72.0,0.0,,False
@@ -840,63 +840,63 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 34,1954,2,bill-vukovich,kurtis-kraft,offenhauser,14,1.0,FIN,19.0,200.0,8.0,,False
 34,1954,2,jimmy-bryan,kuzma,offenhauser,9,2.0,FIN,3.0,200.0,6.0,,False
 34,1954,2,jack-mcgrath,kurtis-kraft,offenhauser,2,3.0,FIN,1.0,200.0,5.0,,False
-34,1954,2,troy-ruttman,kurtis-kraft,offenhauser,34,4.0,FIN,11.0,200.0,1.5,,False
-34,1954,2,duane-carter,kurtis-kraft,offenhauser,34,4.0,FIN,,,1.5,,True
+34,1954,2,troy-ruttman,kurtis-kraft,offenhauser,34,4.0,FIN,11.0,130.0,1.5,,True
+34,1954,2,duane-carter,kurtis-kraft,offenhauser,34,4.0,FIN,,70.0,1.5,,True
 34,1954,2,mike-nazaruk,kurtis-kraft,offenhauser,73,5.0,FIN,14.0,200.0,2.0,,False
 34,1954,2,fred-agabashian,kurtis-kraft,offenhauser,77,6.0,FIN,24.0,200.0,0.0,,False
 34,1954,2,don-freeland,phillips,offenhauser,7,7.0,FIN,6.0,200.0,0.0,,False
-34,1954,2,paul-russo,kurtis-kraft,offenhauser,5,8.0,FIN,32.0,200.0,0.0,,False
-34,1954,2,jerry-hoyt,kurtis-kraft,offenhauser,5,8.0,FIN,,,0.0,,True
+34,1954,2,paul-russo,kurtis-kraft,offenhauser,5,8.0,FIN,32.0,150.0,0.0,,True
+34,1954,2,jerry-hoyt,kurtis-kraft,offenhauser,5,8.0,FIN,,50.0,0.0,,True
 34,1954,2,larry-crockett,kurtis-kraft,offenhauser,28,9.0,FIN,25.0,200.0,0.0,,False
 34,1954,2,cal-niday,stevens,offenhauser,24,10.0,FIN,13.0,200.0,0.0,,False
-34,1954,2,art-cross,kurtis-kraft,offenhauser,45,11.0,FIN,27.0,200.0,0.0,,False
-34,1954,2,johnnie-parsons,kurtis-kraft,offenhauser,45,11.0,FIN,,,0.0,,True
-34,1954,2,sam-hanks,kurtis-kraft,offenhauser,45,11.0,FIN,,,0.0,,True
-34,1954,2,andy-linden,kurtis-kraft,offenhauser,45,11.0,FIN,,,0.0,,True
-34,1954,2,jimmy-davies,kurtis-kraft,offenhauser,45,11.0,FIN,,,0.0,,True
-34,1954,2,chuck-stevenson,kuzma,offenhauser,98,12.0,FIN,5.0,199.0,0.0,,False
-34,1954,2,walt-faulkner,kuzma,offenhauser,98,12.0,FIN,,,0.0,,True
+34,1954,2,art-cross,kurtis-kraft,offenhauser,45,11.0,FIN,27.0,120.0,0.0,,True
+34,1954,2,johnnie-parsons,kurtis-kraft,offenhauser,45,11.0,FIN,,22.0,0.0,,True
+34,1954,2,sam-hanks,kurtis-kraft,offenhauser,45,11.0,FIN,,11.0,0.0,,True
+34,1954,2,andy-linden,kurtis-kraft,offenhauser,45,11.0,FIN,,17.0,0.0,,True
+34,1954,2,jimmy-davies,kurtis-kraft,offenhauser,45,11.0,FIN,,30.0,0.0,,True
+34,1954,2,chuck-stevenson,kuzma,offenhauser,98,12.0,FIN,5.0,82.0,0.0,,True
+34,1954,2,walt-faulkner,kuzma,offenhauser,98,12.0,FIN,,117.0,0.0,,True
 34,1954,2,manny-ayulo,kuzma,offenhauser,88,13.0,FIN,22.0,197.0,0.0,,False
 34,1954,2,bob-sweikert,kurtis-kraft,offenhauser,17,14.0,FIN,9.0,197.0,0.0,,False
-34,1954,2,duane-carter,kurtis-kraft,offenhauser,16,15.0,FIN,8.0,196.0,0.0,,False
-34,1954,2,marshall-teague,kurtis-kraft,offenhauser,16,15.0,FIN,,,0.0,,True
-34,1954,2,jimmy-jackson,kurtis-kraft,offenhauser,16,15.0,FIN,,,0.0,,True
-34,1954,2,tony-bettenhausen,kurtis-kraft,offenhauser,16,15.0,FIN,,,0.0,,True
+34,1954,2,duane-carter,kurtis-kraft,offenhauser,16,15.0,FIN,8.0,76.0,0.0,,True
+34,1954,2,marshall-teague,kurtis-kraft,offenhauser,16,15.0,FIN,,29.0,0.0,,True
+34,1954,2,jimmy-jackson,kurtis-kraft,offenhauser,16,15.0,FIN,,57.0,0.0,,True
+34,1954,2,tony-bettenhausen,kurtis-kraft,offenhauser,16,15.0,FIN,,34.0,0.0,,True
 34,1954,2,ernie-mccoy,kurtis-kraft,offenhauser,32,16.0,FIN,20.0,194.0,0.0,,False
 34,1954,2,jimmy-reece,pankratz,offenhauser,25,17.0,FIN,7.0,194.0,0.0,,False
-34,1954,2,ed-elisian,stevens,offenhauser,27,18.0,FIN,31.0,193.0,0.0,,False
-34,1954,2,bob-scott,stevens,offenhauser,27,18.0,FIN,,,0.0,,True
-34,1954,2,frank-armi,kurtis-kraft,offenhauser,71,19.0,FIN,33.0,193.0,0.0,,False
-34,1954,2,george-fonder,kurtis-kraft,offenhauser,71,19.0,FIN,,,0.0,,True
-34,1954,2,sam-hanks,kurtis-kraft,offenhauser,1,20.0,FIN,10.0,191.0,0.0,Spun off,False
-34,1954,2,jimmy-davies,kurtis-kraft,offenhauser,1,20.0,FIN,,,0.0,,True
-34,1954,2,jim-rathmann,kurtis-kraft,offenhauser,1,20.0,FIN,,,0.0,,True
+34,1954,2,ed-elisian,stevens,offenhauser,27,18.0,FIN,31.0,148.0,0.0,,True
+34,1954,2,bob-scott,stevens,offenhauser,27,18.0,FIN,,45.0,0.0,,True
+34,1954,2,frank-armi,kurtis-kraft,offenhauser,71,19.0,FIN,33.0,169.0,0.0,,True
+34,1954,2,george-fonder,kurtis-kraft,offenhauser,71,19.0,FIN,,24.0,0.0,,True
+34,1954,2,sam-hanks,kurtis-kraft,offenhauser,1,20.0,FIN,10.0,112.0,0.0,Spun off,True
+34,1954,2,jimmy-davies,kurtis-kraft,offenhauser,1,20.0,FIN,,36.0,0.0,,True
+34,1954,2,jim-rathmann,kurtis-kraft,offenhauser,1,20.0,FIN,,43.0,0.0,,True
 34,1954,2,pat-oconnor,kurtis-kraft,offenhauser,35,21.0,FIN,12.0,181.0,0.0,Spun off,False
-34,1954,2,rodger-ward,pawl,offenhauser,12,22.0,FIN,16.0,172.0,0.0,Retirement,False
-34,1954,2,eddie-johnson,pawl,offenhauser,12,22.0,FIN,,,0.0,,True
-34,1954,2,gene-hartley,kurtis-kraft,offenhauser,31,23.0,FIN,17.0,168.0,0.0,Clutch,False
-34,1954,2,marshall-teague,kurtis-kraft,offenhauser,31,23.0,FIN,,,0.0,,True
-34,1954,2,johnny-thomson,nichels,offenhauser,43,24.0,FIN,4.0,165.0,0.0,Retirement,False
-34,1954,2,andy-linden,nichels,offenhauser,43,24.0,FIN,,,0.0,,True
-34,1954,2,bill-homeier,nichels,offenhauser,43,24.0,FIN,,,0.0,,True
-34,1954,2,andy-linden,schroeder,offenhauser,74,25.0,FIN,23.0,165.0,0.0,Suspension,False
-34,1954,2,bob-scott,schroeder,offenhauser,74,25.0,FIN,,,0.0,,True
+34,1954,2,rodger-ward,pawl,offenhauser,12,22.0,FIN,16.0,105.0,0.0,Retirement,True
+34,1954,2,eddie-johnson,pawl,offenhauser,12,22.0,FIN,,67.0,0.0,,True
+34,1954,2,gene-hartley,kurtis-kraft,offenhauser,31,23.0,FIN,17.0,151.0,0.0,Clutch,True
+34,1954,2,marshall-teague,kurtis-kraft,offenhauser,31,23.0,FIN,,17.0,0.0,,True
+34,1954,2,johnny-thomson,nichels,offenhauser,43,24.0,FIN,4.0,113.0,0.0,Retirement,True
+34,1954,2,andy-linden,nichels,offenhauser,43,24.0,FIN,,27.0,0.0,,True
+34,1954,2,bill-homeier,nichels,offenhauser,43,24.0,FIN,,25.0,0.0,,True
+34,1954,2,andy-linden,schroeder,offenhauser,74,25.0,FIN,23.0,113.0,0.0,Suspension,True
+34,1954,2,bob-scott,schroeder,offenhauser,74,25.0,FIN,,52.0,0.0,,True
 34,1954,2,jerry-hoyt,kurtis-kraft,offenhauser,99,26.0,FIN,30.0,130.0,0.0,Engine,False
 34,1954,2,jimmy-daywalt,kurtis-kraft,offenhauser,19,27.0,FIN,2.0,111.0,0.0,Accident,False
-34,1954,2,jim-rathmann,kurtis-kraft,offenhauser,38,28.0,FIN,28.0,110.0,0.0,Accident,False
-34,1954,2,pat-flaherty,kurtis-kraft,offenhauser,38,28.0,FIN,,,0.0,,True
+34,1954,2,jim-rathmann,kurtis-kraft,offenhauser,38,28.0,FIN,28.0,95.0,0.0,Accident,True
+34,1954,2,pat-flaherty,kurtis-kraft,offenhauser,38,28.0,FIN,,15.0,0.0,,True
 34,1954,2,tony-bettenhausen,kurtis-kraft,offenhauser,10,29.0,FIN,21.0,105.0,0.0,Wheel bearing,False
-34,1954,2,spider-webb,bromme,offenhauser,65,30.0,FIN,29.0,104.0,0.0,Fuel pump,False
-34,1954,2,danny-kladis,bromme,offenhauser,65,30.0,FIN,,,0.0,,True
-34,1954,2,len-duncan,schroeder,offenhauser,33,31.0,FIN,26.0,101.0,0.0,Brakes,False
-34,1954,2,george-fonder,schroeder,offenhauser,33,31.0,FIN,,,0.0,,True
+34,1954,2,spider-webb,bromme,offenhauser,65,30.0,FIN,29.0,54.0,0.0,Fuel pump,True
+34,1954,2,danny-kladis,bromme,offenhauser,65,30.0,FIN,,50.0,0.0,,True
+34,1954,2,len-duncan,schroeder,offenhauser,33,31.0,FIN,26.0,43.0,0.0,Brakes,True
+34,1954,2,george-fonder,schroeder,offenhauser,33,31.0,FIN,,58.0,0.0,,True
 34,1954,2,johnnie-parsons,kurtis-kraft,offenhauser,15,32.0,FIN,15.0,79.0,0.0,Engine,False
 34,1954,2,bill-homeier,kurtis-kraft,offenhauser,51,33.0,FIN,18.0,74.0,0.0,Accident,False
 35,1954,3,juan-manuel-fangio,maserati,maserati,26,1.0,FIN,1.0,36.0,9.0,,False
 35,1954,3,maurice-trintignant,ferrari,ferrari,8,2.0,FIN,6.0,36.0,6.0,,False
 35,1954,3,stirling-moss,maserati,maserati,22,3.0,FIN,9.0,35.0,4.0,,False
-35,1954,3,mike-hawthorn,ferrari,ferrari,10,4.0,FIN,5.0,35.0,1.5,,False
-35,1954,3,jose-froilan-gonzalez,ferrari,ferrari,10,4.0,FIN,,,1.5,,True
+35,1954,3,mike-hawthorn,ferrari,ferrari,10,4.0,FIN,5.0,20.0,1.5,,True
+35,1954,3,jose-froilan-gonzalez,ferrari,ferrari,10,4.0,FIN,,15.0,1.5,,True
 35,1954,3,andre-pilette,gordini,gordini,18,5.0,FIN,8.0,35.0,2.0,,False
 35,1954,3,birabongse-bhanudej,maserati,maserati,20,6.0,FIN,13.0,35.0,0.0,,False
 35,1954,3,sergio-mantovani,maserati,maserati,30,7.0,FIN,11.0,34.0,0.0,,False
@@ -948,10 +948,10 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 37,1954,5,bill-whitehouse,connaught,lea-francis,22,,DNF,19.0,63.0,0.0,Fuel system,False
 37,1954,5,jean-behra,gordini,gordini,17,,DNF,5.0,54.0,0.14,Suspension,False
 37,1954,5,roy-salvadori,maserati,maserati,5,,DNF,7.0,53.0,0.0,Transmission,False
-37,1954,5,birabongse-bhanudej,maserati,maserati,6,,DNF,10.0,44.0,0.0,Accident,False
-37,1954,5,ron-flockhart,maserati,maserati,6,,DNF,,,0.0,,True
-37,1954,5,luigi-villoresi,maserati,maserati,32,,DNF,27.0,40.0,0.0,Engine,False
-37,1954,5,alberto-ascari,maserati,maserati,32,,DNF,,,0.0,,True
+37,1954,5,birabongse-bhanudej,maserati,maserati,6,,DNF,10.0,42.0,0.0,Accident,True
+37,1954,5,ron-flockhart,maserati,maserati,6,,DNF,,2.0,0.0,,True
+37,1954,5,luigi-villoresi,maserati,maserati,32,,DNF,27.0,30.0,0.0,Engine,True
+37,1954,5,alberto-ascari,maserati,maserati,32,,DNF,,10.0,0.0,,True
 37,1954,5,john-riseley-prichard,connaught,lea-francis,24,,DNF,21.0,40.0,0.0,Accident,False
 37,1954,5,reg-parnell,ferrari,ferrari,12,,DNF,14.0,25.0,0.0,Engine,False
 37,1954,5,alberto-ascari,maserati,maserati,31,,DNF,30.0,21.0,0.14,Engine,False
@@ -964,8 +964,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 37,1954,5,alan-brown,cooper,bristol,27,,DNS,26.0,,0.0,,False
 37,1954,5,rodney-nuckey,cooper,bristol,30,,DNS,29.0,,0.0,,False
 38,1954,6,juan-manuel-fangio,mercedes,mercedes,18,1.0,FIN,1.0,22.0,8.0,,False
-38,1954,6,jose-froilan-gonzalez,ferrari,ferrari,1,2.0,FIN,5.0,22.0,3.0,,False
-38,1954,6,mike-hawthorn,ferrari,ferrari,1,2.0,FIN,,,3.0,,True
+38,1954,6,jose-froilan-gonzalez,ferrari,ferrari,1,2.0,FIN,5.0,16.0,3.0,,True
+38,1954,6,mike-hawthorn,ferrari,ferrari,1,2.0,FIN,,6.0,3.0,,True
 38,1954,6,maurice-trintignant,ferrari,ferrari,2,3.0,FIN,7.0,22.0,4.0,,False
 38,1954,6,karl-kling,mercedes,mercedes,19,4.0,FIN,23.0,22.0,4.0,,False
 38,1954,6,sergio-mantovani,maserati,maserati,7,5.0,FIN,15.0,22.0,2.0,,False
@@ -1006,8 +1006,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 39,1954,7,robert-manzon,ferrari,ferrari,24,,DNS,,,0.0,Accident,False
 40,1954,8,juan-manuel-fangio,mercedes,mercedes,16,1.0,FIN,1.0,80.0,8.0,,False
 40,1954,8,mike-hawthorn,ferrari,ferrari,40,2.0,FIN,7.0,79.0,6.0,,False
-40,1954,8,umberto-maglioli,ferrari,ferrari,38,3.0,FIN,13.0,78.0,2.0,,False
-40,1954,8,jose-froilan-gonzalez,ferrari,ferrari,38,3.0,FIN,,,3.0,,True
+40,1954,8,umberto-maglioli,ferrari,ferrari,38,3.0,FIN,13.0,30.0,2.0,,True
+40,1954,8,jose-froilan-gonzalez,ferrari,ferrari,38,3.0,FIN,,48.0,3.0,,True
 40,1954,8,hans-herrmann,mercedes,mercedes,12,4.0,FIN,8.0,77.0,3.0,,False
 40,1954,8,maurice-trintignant,ferrari,ferrari,30,5.0,FIN,11.0,75.0,2.0,,False
 40,1954,8,fred-wacker,gordini,gordini,42,6.0,FIN,18.0,75.0,0.0,,False
@@ -1036,8 +1036,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 41,1954,9,ken-wharton,maserati,maserati,28,8.0,FIN,14.0,74.0,0.0,,False
 41,1954,9,birabongse-bhanudej,maserati,maserati,18,9.0,FIN,15.0,68.0,0.0,,False
 41,1954,9,sergio-mantovani,maserati,maserati,12,,DNF,10.0,58.0,0.0,Brakes,False
-41,1954,9,emmanuel-de-graffenried,maserati,maserati,22,,DNF,21.0,57.0,0.0,Engine,False
-41,1954,9,ottorino-volonterio,maserati,maserati,22,,DNF,,,0.0,,True
+41,1954,9,emmanuel-de-graffenried,maserati,maserati,22,,DNF,21.0,30.0,0.0,Engine,True
+41,1954,9,ottorino-volonterio,maserati,maserati,22,,DNF,,27.0,0.0,,True
 41,1954,9,hans-herrmann,mercedes,mercedes,6,,DNF,9.0,50.0,0.0,Injection,False
 41,1954,9,maurice-trintignant,ferrari,ferrari,40,,DNF,8.0,47.0,0.0,Gearbox,False
 41,1954,9,jacques-pollet,gordini,gordini,48,,DNF,16.0,37.0,0.0,Engine,False
@@ -1050,31 +1050,31 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 41,1954,9,robert-manzon,ferrari,ferrari,20,,DNF,17.0,2.0,0.0,Engine,False
 41,1954,9,peter-collins,vanwall,vanwall,42,,DNS,,,0.0,Accident,False
 42,1955,1,juan-manuel-fangio,mercedes,mercedes,2,1.0,FIN,3.0,96.0,9.0,,False
-42,1955,1,jose-froilan-gonzalez,ferrari,ferrari,12,2.0,FIN,1.0,96.0,2.0,,False
-42,1955,1,nino-farina,ferrari,ferrari,12,2.0,FIN,,,2.0,,True
-42,1955,1,maurice-trintignant,ferrari,ferrari,12,2.0,FIN,,,2.0,,True
-42,1955,1,nino-farina,ferrari,ferrari,10,3.0,FIN,5.0,94.0,1.33,,False
-42,1955,1,maurice-trintignant,ferrari,ferrari,10,3.0,FIN,,,1.33,,True
-42,1955,1,umberto-maglioli,ferrari,ferrari,10,3.0,FIN,,,1.33,,True
-42,1955,1,hans-herrmann,mercedes,mercedes,8,4.0,FIN,10.0,94.0,1.0,,False
-42,1955,1,karl-kling,mercedes,mercedes,8,4.0,FIN,,,1.0,,True
-42,1955,1,stirling-moss,mercedes,mercedes,8,4.0,FIN,,,1.0,,True
+42,1955,1,jose-froilan-gonzalez,ferrari,ferrari,12,2.0,FIN,1.0,60.0,2.0,,True
+42,1955,1,nino-farina,ferrari,ferrari,12,2.0,FIN,,20.0,2.0,,True
+42,1955,1,maurice-trintignant,ferrari,ferrari,12,2.0,FIN,,16.0,2.0,,True
+42,1955,1,nino-farina,ferrari,ferrari,10,3.0,FIN,5.0,50.0,1.33,,True
+42,1955,1,maurice-trintignant,ferrari,ferrari,10,3.0,FIN,,22.0,1.33,,True
+42,1955,1,umberto-maglioli,ferrari,ferrari,10,3.0,FIN,,22.0,1.33,,True
+42,1955,1,hans-herrmann,mercedes,mercedes,8,4.0,FIN,10.0,30.0,1.0,,True
+42,1955,1,karl-kling,mercedes,mercedes,8,4.0,FIN,,30.0,1.0,,True
+42,1955,1,stirling-moss,mercedes,mercedes,8,4.0,FIN,,34.0,1.0,,True
 42,1955,1,roberto-mieres,maserati,maserati,18,5.0,FIN,16.0,91.0,2.0,,False
-42,1955,1,harry-schell,maserati,maserati,28,6.0,FIN,7.0,88.0,0.0,,False
-42,1955,1,jean-behra,maserati,maserati,28,6.0,FIN,,,0.0,,True
-42,1955,1,luigi-musso,maserati,maserati,22,7.0,FIN,18.0,83.0,0.0,,False
-42,1955,1,sergio-mantovani,maserati,maserati,22,7.0,FIN,,,0.0,,True
-42,1955,1,harry-schell,maserati,maserati,22,7.0,FIN,,,0.0,,True
-42,1955,1,clemar-bucci,maserati,maserati,26,,DNF,20.0,54.0,0.0,Fuel pressure,False
-42,1955,1,harry-schell,maserati,maserati,26,,DNF,,,0.0,,True
-42,1955,1,carlos-menditeguy,maserati,maserati,26,,DNF,,,0.0,,True
-42,1955,1,sergio-mantovani,maserati,maserati,20,,DNF,19.0,54.0,0.0,Engine,False
-42,1955,1,jean-behra,maserati,maserati,20,,DNF,,,0.0,,True
-42,1955,1,luigi-musso,maserati,maserati,20,,DNF,,,0.0,,True
+42,1955,1,harry-schell,maserati,maserati,28,6.0,FIN,7.0,50.0,0.0,,True
+42,1955,1,jean-behra,maserati,maserati,28,6.0,FIN,,38.0,0.0,,True
+42,1955,1,luigi-musso,maserati,maserati,22,7.0,FIN,18.0,50.0,0.0,,True
+42,1955,1,sergio-mantovani,maserati,maserati,22,7.0,FIN,,20.0,0.0,,True
+42,1955,1,harry-schell,maserati,maserati,22,7.0,FIN,,13.0,0.0,,True
+42,1955,1,clemar-bucci,maserati,maserati,26,,DNF,20.0,30.0,0.0,Fuel pressure,True
+42,1955,1,harry-schell,maserati,maserati,26,,DNF,,14.0,0.0,,True
+42,1955,1,carlos-menditeguy,maserati,maserati,26,,DNF,,10.0,0.0,,True
+42,1955,1,sergio-mantovani,maserati,maserati,20,,DNF,19.0,30.0,0.0,Engine,True
+42,1955,1,jean-behra,maserati,maserati,20,,DNF,,14.0,0.0,,True
+42,1955,1,luigi-musso,maserati,maserati,20,,DNF,,10.0,0.0,,True
 42,1955,1,jesus-iglesias,gordini,gordini,42,,DNF,17.0,38.0,0.0,Transmission,False
 42,1955,1,maurice-trintignant,ferrari,ferrari,14,,DNF,14.0,36.0,0.0,Engine,False
-42,1955,1,eugenio-castellotti,lancia,lancia,36,,DNF,12.0,35.0,0.0,Accident,False
-42,1955,1,luigi-villoresi,lancia,lancia,36,,DNF,,,0.0,,True
+42,1955,1,eugenio-castellotti,lancia,lancia,36,,DNF,12.0,20.0,0.0,Accident,True
+42,1955,1,luigi-villoresi,lancia,lancia,36,,DNF,,15.0,0.0,,True
 42,1955,1,stirling-moss,mercedes,mercedes,6,,DNF,8.0,29.0,0.0,Fuel system,False
 42,1955,1,alberto-uria,maserati,maserati,30,,DNF,21.0,22.0,0.0,Out of fuel,False
 42,1955,1,alberto-ascari,lancia,lancia,32,,DNF,2.0,21.0,0.0,Accident,False
@@ -1086,17 +1086,17 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 42,1955,1,carlos-menditeguy,maserati,maserati,24,,DNF,13.0,1.0,0.0,Accident,False
 43,1955,2,maurice-trintignant,ferrari,ferrari,44,1.0,FIN,9.0,100.0,8.0,,False
 43,1955,2,eugenio-castellotti,lancia,lancia,30,2.0,FIN,4.0,100.0,6.0,,False
-43,1955,2,jean-behra,maserati,maserati,34,3.0,FIN,5.0,99.0,2.0,,False
-43,1955,2,cesare-perdisa,maserati,maserati,34,3.0,FIN,,,2.0,,True
+43,1955,2,jean-behra,maserati,maserati,34,3.0,FIN,5.0,42.0,2.0,,True
+43,1955,2,cesare-perdisa,maserati,maserati,34,3.0,FIN,,57.0,2.0,,True
 43,1955,2,nino-farina,ferrari,ferrari,42,4.0,FIN,14.0,99.0,3.0,,False
 43,1955,2,luigi-villoresi,lancia,lancia,28,5.0,FIN,7.0,99.0,2.0,,False
 43,1955,2,louis-chiron,lancia,lancia,32,6.0,FIN,19.0,95.0,0.0,,False
 43,1955,2,jacques-pollet,gordini,gordini,10,7.0,FIN,20.0,91.0,0.0,,False
-43,1955,2,piero-taruffi,ferrari,ferrari,48,8.0,FIN,15.0,86.0,0.0,,False
-43,1955,2,paul-frere,ferrari,ferrari,48,8.0,FIN,,,0.0,,True
+43,1955,2,piero-taruffi,ferrari,ferrari,48,8.0,FIN,15.0,50.0,0.0,,True
+43,1955,2,paul-frere,ferrari,ferrari,48,8.0,FIN,,36.0,0.0,,True
 43,1955,2,stirling-moss,mercedes,mercedes,6,9.0,FIN,3.0,81.0,0.0,,False
-43,1955,2,cesare-perdisa,maserati,maserati,40,,DNF,11.0,86.0,0.0,Spun off,False
-43,1955,2,jean-behra,maserati,maserati,40,,DNF,,,0.0,,True
+43,1955,2,cesare-perdisa,maserati,maserati,40,,DNF,11.0,40.0,0.0,Spun off,True
+43,1955,2,jean-behra,maserati,maserati,40,,DNF,,46.0,0.0,,True
 43,1955,2,alberto-ascari,lancia,lancia,26,,DNF,2.0,80.0,0.0,Accident,False
 43,1955,2,harry-schell,ferrari,ferrari,46,,DNF,18.0,68.0,0.0,Engine,False
 43,1955,2,roberto-mieres,maserati,maserati,36,,DNF,6.0,64.0,0.0,Transmission,False
@@ -1111,12 +1111,12 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 43,1955,2,ted-whiteaway,hwm,alta,24,,DNQ,,,0.0,,False
 43,1955,2,hans-herrmann,mercedes,mercedes,4,,DNQ,,,0.0,Injury,False
 44,1955,3,bob-sweikert,kurtis-kraft,offenhauser,6,1.0,FIN,14.0,200.0,8.0,,False
-44,1955,3,tony-bettenhausen,kurtis-kraft,offenhauser,10,2.0,FIN,2.0,200.0,3.0,,False
-44,1955,3,paul-russo,kurtis-kraft,offenhauser,10,2.0,FIN,,,3.0,,True
+44,1955,3,tony-bettenhausen,kurtis-kraft,offenhauser,10,2.0,FIN,2.0,123.0,3.0,,True
+44,1955,3,paul-russo,kurtis-kraft,offenhauser,10,2.0,FIN,,77.0,3.0,,True
 44,1955,3,jimmy-davies,kurtis-kraft,offenhauser,15,3.0,FIN,10.0,200.0,4.0,,False
 44,1955,3,johnny-thomson,kuzma,offenhauser,44,4.0,FIN,33.0,200.0,3.0,,False
-44,1955,3,walt-faulkner,kurtis-kraft,offenhauser,77,5.0,FIN,7.0,200.0,1.0,,False
-44,1955,3,bill-homeier,kurtis-kraft,offenhauser,77,5.0,FIN,,,1.0,,True
+44,1955,3,walt-faulkner,kurtis-kraft,offenhauser,77,5.0,FIN,7.0,176.0,1.0,,True
+44,1955,3,bill-homeier,kurtis-kraft,offenhauser,77,5.0,FIN,,24.0,1.0,,True
 44,1955,3,andy-linden,kurtis-kraft,offenhauser,19,6.0,FIN,8.0,200.0,0.0,,False
 44,1955,3,al-herman,kurtis-kraft,offenhauser,71,7.0,FIN,16.0,200.0,0.0,,False
 44,1955,3,pat-oconnor,kurtis-kraft,offenhauser,29,8.0,FIN,19.0,200.0,0.0,,False
@@ -1149,8 +1149,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 45,1955,4,stirling-moss,mercedes,mercedes,14,2.0,FIN,3.0,36.0,6.0,,False
 45,1955,4,nino-farina,ferrari,ferrari,2,3.0,FIN,4.0,36.0,4.0,,False
 45,1955,4,paul-frere,ferrari,ferrari,6,4.0,FIN,8.0,36.0,3.0,,False
-45,1955,4,roberto-mieres,maserati,maserati,24,5.0,FIN,13.0,35.0,1.0,,False
-45,1955,4,jean-behra,maserati,maserati,24,5.0,FIN,,,1.0,,True
+45,1955,4,roberto-mieres,maserati,maserati,24,5.0,FIN,13.0,10.0,1.0,,True
+45,1955,4,jean-behra,maserati,maserati,24,5.0,FIN,,25.0,1.0,,True
 45,1955,4,maurice-trintignant,ferrari,ferrari,4,6.0,FIN,10.0,35.0,0.0,,False
 45,1955,4,luigi-musso,maserati,maserati,22,7.0,FIN,7.0,34.0,0.0,,False
 45,1955,4,cesare-perdisa,maserati,maserati,26,8.0,FIN,11.0,33.0,0.0,,False
@@ -1183,12 +1183,12 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 47,1955,6,karl-kling,mercedes,mercedes,14,3.0,FIN,4.0,90.0,4.0,,False
 47,1955,6,piero-taruffi,mercedes,mercedes,50,4.0,FIN,5.0,89.0,3.0,,False
 47,1955,6,luigi-musso,maserati,maserati,4,5.0,FIN,9.0,89.0,2.0,,False
-47,1955,6,mike-hawthorn,ferrari,ferrari,16,6.0,FIN,12.0,87.0,0.0,,False
-47,1955,6,eugenio-castellotti,ferrari,ferrari,16,6.0,FIN,,,0.0,,True
+47,1955,6,mike-hawthorn,ferrari,ferrari,16,6.0,FIN,12.0,60.0,0.0,,True
+47,1955,6,eugenio-castellotti,ferrari,ferrari,16,6.0,FIN,,27.0,0.0,,True
 47,1955,6,mike-sparken,gordini,gordini,26,7.0,FIN,23.0,81.0,0.0,,False
 47,1955,6,lance-macklin,maserati,maserati,46,8.0,FIN,16.0,79.0,0.0,,False
-47,1955,6,ken-wharton,vanwall,vanwall,28,9.0,FIN,15.0,72.0,0.0,,False
-47,1955,6,harry-schell,vanwall,vanwall,28,9.0,FIN,,,0.0,,True
+47,1955,6,ken-wharton,vanwall,vanwall,28,9.0,FIN,15.0,50.0,0.0,,True
+47,1955,6,harry-schell,vanwall,vanwall,28,9.0,FIN,,22.0,0.0,,True
 47,1955,6,maurice-trintignant,ferrari,ferrari,18,,DNF,13.0,59.0,0.0,Overheating,False
 47,1955,6,roberto-mieres,maserati,maserati,6,,DNF,6.0,47.0,0.0,Engine,False
 47,1955,6,jack-brabham,cooper,bristol,40,,DNF,25.0,30.0,0.0,Engine,False
@@ -1198,8 +1198,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 47,1955,6,roy-salvadori,maserati,maserati,44,,DNF,20.0,23.0,0.0,Gearbox,False
 47,1955,6,horace-gould,maserati,maserati,48,,DNF,22.0,22.0,0.0,Brakes,False
 47,1955,6,harry-schell,vanwall,vanwall,30,,DNF,7.0,20.0,0.0,Throttle,False
-47,1955,6,tony-rolt,connaught,alta,36,,DNF,14.0,19.0,0.0,Transmission,False
-47,1955,6,peter-walker,connaught,alta,36,,DNF,,,0.0,,True
+47,1955,6,tony-rolt,connaught,alta,36,,DNF,14.0,10.0,0.0,Transmission,True
+47,1955,6,peter-walker,connaught,alta,36,,DNF,,9.0,0.0,,True
 47,1955,6,leslie-marr,connaught,alta,38,,DNF,19.0,18.0,0.0,Brakes,False
 47,1955,6,eugenio-castellotti,ferrari,ferrari,20,,DNF,10.0,16.0,0.0,Transmission,False
 47,1955,6,andre-simon,maserati,maserati,8,,DNF,8.0,9.0,0.0,Gearbox,False
@@ -1229,15 +1229,15 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 48,1955,7,nino-farina,lancia,lancia,2,,DNS,5.0,,0.0,Tyre,False
 48,1955,7,luigi-villoresi,lancia,lancia,10,,DNS,8.0,,0.0,Tyre,False
 48,1955,7,luigi-piotti,arzani-volpini,maserati,46,,DNS,,,0.0,Engine,False
-49,1956,1,luigi-musso,ferrari,ferrari,34,1.0,FIN,3.0,98.0,4.0,,False
-49,1956,1,juan-manuel-fangio,ferrari,ferrari,34,1.0,FIN,,,5.0,,True
+49,1956,1,luigi-musso,ferrari,ferrari,34,1.0,FIN,3.0,30.0,4.0,,True
+49,1956,1,juan-manuel-fangio,ferrari,ferrari,34,1.0,FIN,,68.0,5.0,,True
 49,1956,1,jean-behra,maserati,maserati,4,2.0,FIN,4.0,98.0,6.0,,False
 49,1956,1,mike-hawthorn,maserati,maserati,14,3.0,FIN,8.0,96.0,4.0,,False
-49,1956,1,chico-landi,maserati,maserati,10,4.0,FIN,11.0,92.0,1.5,,False
-49,1956,1,gerino-gerini,maserati,maserati,10,4.0,FIN,,,1.5,,True
+49,1956,1,chico-landi,maserati,maserati,10,4.0,FIN,11.0,46.0,1.5,,True
+49,1956,1,gerino-gerini,maserati,maserati,10,4.0,FIN,,46.0,1.5,,True
 49,1956,1,olivier-gendebien,ferrari,ferrari,38,5.0,FIN,10.0,91.0,2.0,,False
-49,1956,1,alberto-uria,maserati,maserati,16,6.0,FIN,13.0,88.0,0.0,,False
-49,1956,1,oscar-gonzalez,maserati,maserati,16,6.0,FIN,,,0.0,,True
+49,1956,1,alberto-uria,maserati,maserati,16,6.0,FIN,13.0,44.0,0.0,,True
+49,1956,1,oscar-gonzalez,maserati,maserati,16,6.0,FIN,,44.0,0.0,,True
 49,1956,1,stirling-moss,maserati,maserati,2,,DNF,7.0,81.0,0.0,Engine,False
 49,1956,1,peter-collins,ferrari,ferrari,36,,DNF,9.0,58.0,0.0,Accident,False
 49,1956,1,luigi-piotti,maserati,maserati,8,,DNF,12.0,57.0,0.0,Accident,False
@@ -1246,14 +1246,14 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 49,1956,1,jose-froilan-gonzalez,maserati,maserati,12,,DNF,5.0,24.0,0.0,Engine,False
 49,1956,1,juan-manuel-fangio,ferrari,ferrari,30,,DNF,1.0,22.0,0.0,Fuel pump,False
 50,1956,2,stirling-moss,maserati,maserati,28,1.0,FIN,2.0,100.0,8.0,,False
-50,1956,2,peter-collins,ferrari,ferrari,26,2.0,FIN,9.0,100.0,3.0,,False
-50,1956,2,juan-manuel-fangio,ferrari,ferrari,26,2.0,FIN,,,4.0,,True
+50,1956,2,peter-collins,ferrari,ferrari,26,2.0,FIN,9.0,54.0,3.0,,True
+50,1956,2,juan-manuel-fangio,ferrari,ferrari,26,2.0,FIN,,46.0,4.0,,True
 50,1956,2,jean-behra,maserati,maserati,30,3.0,FIN,4.0,99.0,4.0,,False
-50,1956,2,juan-manuel-fangio,ferrari,ferrari,20,4.0,FIN,1.0,94.0,0.0,,False
-50,1956,2,eugenio-castellotti,ferrari,ferrari,20,4.0,FIN,,,1.5,,True
+50,1956,2,juan-manuel-fangio,ferrari,ferrari,20,4.0,FIN,1.0,40.0,0.0,,True
+50,1956,2,eugenio-castellotti,ferrari,ferrari,20,4.0,FIN,,54.0,1.5,,True
 50,1956,2,hermano-da-silva-ramos,gordini,gordini,6,5.0,FIN,14.0,93.0,2.0,,False
-50,1956,2,elie-bayol,gordini,gordini,4,6.0,FIN,11.0,88.0,0.0,,False
-50,1956,2,andre-pilette,gordini,gordini,4,6.0,FIN,,,0.0,,True
+50,1956,2,elie-bayol,gordini,gordini,4,6.0,FIN,11.0,44.0,0.0,,True
+50,1956,2,andre-pilette,gordini,gordini,4,6.0,FIN,,44.0,0.0,,True
 50,1956,2,cesare-perdisa,maserati,maserati,32,7.0,FIN,7.0,86.0,0.0,,False
 50,1956,2,horace-gould,maserati,maserati,18,8.0,FIN,16.0,85.0,0.0,,False
 50,1956,2,robert-manzon,gordini,gordini,2,,DNF,12.0,90.0,0.0,Accident,False
@@ -1288,8 +1288,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 51,1956,3,jim-rathmann,kurtis-kraft,offenhauser,24,20.0,FIN,2.0,175.0,0.0,Engine,False
 51,1956,3,johnnie-tolan,kurtis-kraft,offenhauser,34,21.0,FIN,31.0,173.0,0.0,Engine,False
 51,1956,3,tony-bettenhausen,kurtis-kraft,offenhauser,99,22.0,FIN,5.0,160.0,0.0,Accident,False
-51,1956,3,ed-elisian,kurtis-kraft,offenhauser,10,23.0,FIN,14.0,160.0,0.0,Brakes,False
-51,1956,3,eddie-russo,kurtis-kraft,offenhauser,10,23.0,FIN,,,0.0,,True
+51,1956,3,ed-elisian,kurtis-kraft,offenhauser,10,23.0,FIN,14.0,123.0,0.0,Brakes,True
+51,1956,3,eddie-russo,kurtis-kraft,offenhauser,10,23.0,FIN,,37.0,0.0,,True
 51,1956,3,jimmy-daywalt,kurtis-kraft,offenhauser,48,24.0,FIN,16.0,134.0,0.0,Accident,False
 51,1956,3,jack-turner,kurtis-kraft,offenhauser,54,25.0,FIN,24.0,131.0,0.0,Engine,False
 51,1956,3,keith-andrews,kurtis-kraft,offenhauser,89,26.0,FIN,20.0,94.0,0.0,Transmission,False
@@ -1302,8 +1302,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 51,1956,3,paul-russo,kurtis-kraft,novi,29,33.0,FIN,8.0,21.0,1.0,Accident,False
 52,1956,4,peter-collins,ferrari,ferrari,8,1.0,FIN,3.0,36.0,8.0,,False
 52,1956,4,paul-frere,ferrari,ferrari,6,2.0,FIN,8.0,36.0,6.0,,False
-52,1956,4,cesare-perdisa,maserati,maserati,34,3.0,FIN,9.0,36.0,2.0,,False
-52,1956,4,stirling-moss,maserati,maserati,34,3.0,FIN,,,3.0,,True
+52,1956,4,cesare-perdisa,maserati,maserati,34,3.0,FIN,9.0,13.0,2.0,,True
+52,1956,4,stirling-moss,maserati,maserati,34,3.0,FIN,,23.0,3.0,,True
 52,1956,4,harry-schell,vanwall,vanwall,10,4.0,FIN,6.0,35.0,3.0,,False
 52,1956,4,luigi-villoresi,maserati,maserati,22,5.0,FIN,11.0,34.0,2.0,,False
 52,1956,4,andre-pilette,ferrari,ferrari,20,6.0,FIN,15.0,33.0,0.0,,False
@@ -1321,14 +1321,14 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 53,1956,5,eugenio-castellotti,ferrari,ferrari,12,2.0,FIN,2.0,61.0,6.0,,False
 53,1956,5,jean-behra,maserati,maserati,4,3.0,FIN,7.0,61.0,4.0,,False
 53,1956,5,juan-manuel-fangio,ferrari,ferrari,10,4.0,FIN,1.0,61.0,4.0,,False
-53,1956,5,cesare-perdisa,maserati,maserati,6,5.0,FIN,13.0,59.0,1.0,,False
-53,1956,5,stirling-moss,maserati,maserati,6,5.0,FIN,,,1.0,,True
+53,1956,5,cesare-perdisa,maserati,maserati,6,5.0,FIN,13.0,20.0,1.0,,True
+53,1956,5,stirling-moss,maserati,maserati,6,5.0,FIN,,39.0,1.0,,True
 53,1956,5,louis-rosier,maserati,maserati,36,6.0,FIN,12.0,58.0,0.0,,False
 53,1956,5,paco-godia,maserati,maserati,40,7.0,FIN,17.0,57.0,0.0,,False
 53,1956,5,hermano-da-silva-ramos,gordini,gordini,32,8.0,FIN,14.0,57.0,0.0,,False
 53,1956,5,robert-manzon,gordini,gordini,30,9.0,FIN,15.0,56.0,0.0,,False
-53,1956,5,mike-hawthorn,vanwall,vanwall,24,10.0,FIN,6.0,56.0,0.0,,False
-53,1956,5,harry-schell,vanwall,vanwall,24,10.0,FIN,,,0.0,,True
+53,1956,5,mike-hawthorn,vanwall,vanwall,24,10.0,FIN,6.0,10.0,0.0,,True
+53,1956,5,harry-schell,vanwall,vanwall,24,10.0,FIN,,46.0,0.0,,True
 53,1956,5,andre-pilette,gordini,gordini,34,11.0,FIN,19.0,55.0,0.0,,False
 53,1956,5,andre-simon,maserati,maserati,42,,DNF,20.0,41.0,0.0,Engine,False
 53,1956,5,piero-taruffi,maserati,maserati,8,,DNF,16.0,40.0,0.0,Engine,False
@@ -1340,8 +1340,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 53,1956,5,harry-schell,vanwall,vanwall,22,,DNF,4.0,5.0,0.0,Engine,False
 53,1956,5,colin-chapman,vanwall,vanwall,26,,DNS,5.0,,0.0,Injury in practice,False
 54,1956,6,juan-manuel-fangio,ferrari,ferrari,1,1.0,FIN,2.0,101.0,8.0,,False
-54,1956,6,alfonso-de-portago,ferrari,ferrari,4,2.0,FIN,12.0,100.0,3.0,,False
-54,1956,6,peter-collins,ferrari,ferrari,4,2.0,FIN,,,3.0,,True
+54,1956,6,alfonso-de-portago,ferrari,ferrari,4,2.0,FIN,12.0,70.0,3.0,,True
+54,1956,6,peter-collins,ferrari,ferrari,4,2.0,FIN,,30.0,3.0,,True
 54,1956,6,jean-behra,maserati,maserati,8,3.0,FIN,13.0,99.0,4.0,,False
 54,1956,6,jack-fairman,connaught,alta,21,4.0,FIN,21.0,98.0,3.0,,False
 54,1956,6,horace-gould,maserati,maserati,31,5.0,FIN,14.0,97.0,2.0,,False
@@ -1349,8 +1349,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 54,1956,6,cesare-perdisa,maserati,maserati,9,7.0,FIN,15.0,95.0,0.0,,False
 54,1956,6,paco-godia,maserati,maserati,10,8.0,FIN,25.0,94.0,0.0,,False
 54,1956,6,robert-manzon,gordini,gordini,15,9.0,FIN,18.0,94.0,0.0,,False
-54,1956,6,eugenio-castellotti,ferrari,ferrari,3,10.0,FIN,8.0,92.0,0.0,,False
-54,1956,6,alfonso-de-portago,ferrari,ferrari,3,10.0,FIN,,,0.0,,True
+54,1956,6,eugenio-castellotti,ferrari,ferrari,3,10.0,FIN,8.0,80.0,0.0,,True
+54,1956,6,alfonso-de-portago,ferrari,ferrari,3,10.0,FIN,,12.0,0.0,,True
 54,1956,6,bob-gerard,cooper,bristol,26,11.0,FIN,22.0,88.0,0.0,,False
 54,1956,6,stirling-moss,maserati,maserati,7,,DNF,1.0,94.0,1.0,Axle,False
 54,1956,6,harry-schell,vanwall,vanwall,16,,DNF,5.0,86.0,0.0,Fuel system,False
@@ -1376,12 +1376,12 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 55,1956,7,louis-rosier,maserati,maserati,15,5.0,FIN,14.0,19.0,2.0,,False
 55,1956,7,ottorino-volonterio,maserati,maserati,22,,NC,19.0,16.0,0.0,,False
 55,1956,7,andre-milhoux,gordini,gordini,11,,DNF,21.0,15.0,0.0,Engine,False
-55,1956,7,alfonso-de-portago,ferrari,ferrari,5,,DNF,10.0,14.0,0.0,Accident,False
-55,1956,7,peter-collins,ferrari,ferrari,5,,DNF,,,0.0,,True
+55,1956,7,alfonso-de-portago,ferrari,ferrari,5,,DNF,10.0,10.0,0.0,Accident,True
+55,1956,7,peter-collins,ferrari,ferrari,5,,DNF,,4.0,0.0,,True
 55,1956,7,luigi-villoresi,maserati,maserati,18,,DNF,20.0,13.0,0.0,Engine,False
 55,1956,7,harry-schell,maserati,maserati,12,,DNF,12.0,13.0,0.0,Overheating,False
-55,1956,7,luigi-musso,ferrari,ferrari,4,,DNF,5.0,11.0,0.0,Accident,False
-55,1956,7,eugenio-castellotti,ferrari,ferrari,4,,DNF,,,0.0,,True
+55,1956,7,luigi-musso,ferrari,ferrari,4,,DNF,5.0,8.0,0.0,Accident,True
+55,1956,7,eugenio-castellotti,ferrari,ferrari,4,,DNF,,3.0,0.0,,True
 55,1956,7,peter-collins,ferrari,ferrari,2,,DNF,2.0,8.0,0.0,Fuel leak,False
 55,1956,7,eugenio-castellotti,ferrari,ferrari,3,,DNF,3.0,5.0,0.0,Electrical,False
 55,1956,7,umberto-maglioli,maserati,maserati,8,,DNF,7.0,3.0,0.0,Steering,False
@@ -1394,21 +1394,21 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 55,1956,7,andre-pilette,gordini,gordini,11,,DNS,18.0,,0.0,Accident in practice,False
 55,1956,7,luigi-piotti,maserati,maserati,18,,DNS,,,0.0,Car raced by Villoresi,False
 56,1956,8,stirling-moss,maserati,maserati,36,1.0,FIN,6.0,50.0,9.0,,False
-56,1956,8,peter-collins,ferrari,ferrari,26,2.0,FIN,7.0,50.0,3.0,,False
-56,1956,8,juan-manuel-fangio,ferrari,ferrari,26,2.0,FIN,,,3.0,,True
+56,1956,8,peter-collins,ferrari,ferrari,26,2.0,FIN,7.0,35.0,3.0,,True
+56,1956,8,juan-manuel-fangio,ferrari,ferrari,26,2.0,FIN,,15.0,3.0,,True
 56,1956,8,ron-flockhart,connaught,alta,4,3.0,FIN,23.0,49.0,4.0,,False
 56,1956,8,paco-godia,maserati,maserati,38,4.0,FIN,17.0,49.0,3.0,,False
 56,1956,8,jack-fairman,connaught,alta,6,5.0,FIN,15.0,47.0,2.0,,False
 56,1956,8,luigi-piotti,maserati,maserati,40,6.0,FIN,14.0,47.0,0.0,,False
 56,1956,8,emmanuel-de-graffenried,maserati,maserati,14,7.0,FIN,18.0,46.0,0.0,,False
-56,1956,8,juan-manuel-fangio,ferrari,ferrari,22,8.0,FIN,1.0,46.0,0.0,,False
-56,1956,8,eugenio-castellotti,ferrari,ferrari,22,8.0,FIN,,,0.0,,True
+56,1956,8,juan-manuel-fangio,ferrari,ferrari,22,8.0,FIN,1.0,30.0,0.0,,True
+56,1956,8,eugenio-castellotti,ferrari,ferrari,22,8.0,FIN,,16.0,0.0,,True
 56,1956,8,andre-simon,gordini,gordini,12,9.0,FIN,24.0,45.0,0.0,,False
 56,1956,8,gerino-gerini,maserati,maserati,42,10.0,FIN,16.0,42.0,0.0,,False
 56,1956,8,roy-salvadori,maserati,maserati,44,11.0,FIN,13.0,41.0,0.0,,False
 56,1956,8,luigi-musso,ferrari,ferrari,28,,DNF,3.0,47.0,0.0,Steering,False
-56,1956,8,umberto-maglioli,maserati,maserati,46,,DNF,12.0,42.0,0.0,Steering,False
-56,1956,8,jean-behra,maserati,maserati,46,,DNF,,,0.0,,True
+56,1956,8,umberto-maglioli,maserati,maserati,46,,DNF,12.0,31.0,0.0,Steering,True
+56,1956,8,jean-behra,maserati,maserati,46,,DNF,,11.0,0.0,,True
 56,1956,8,harry-schell,vanwall,vanwall,18,,DNF,10.0,32.0,0.0,Transmission,False
 56,1956,8,jean-behra,maserati,maserati,32,,DNF,5.0,23.0,0.0,Magneto,False
 56,1956,8,bruce-halford,maserati,maserati,48,,DNF,21.0,16.0,0.0,Engine,False
@@ -1416,8 +1416,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 56,1956,8,piero-taruffi,vanwall,vanwall,16,,DNF,4.0,12.0,0.0,Oil leak,False
 56,1956,8,eugenio-castellotti,ferrari,ferrari,24,,DNF,2.0,9.0,0.0,Tyre,False
 56,1956,8,robert-manzon,gordini,gordini,10,,DNF,22.0,7.0,0.0,Chassis,False
-56,1956,8,luigi-villoresi,maserati,maserati,34,,DNF,8.0,7.0,0.0,Engine,False
-56,1956,8,jo-bonnier,maserati,maserati,34,,DNF,,,0.0,,True
+56,1956,8,luigi-villoresi,maserati,maserati,34,,DNF,8.0,4.0,0.0,Engine,True
+56,1956,8,jo-bonnier,maserati,maserati,34,,DNF,,3.0,0.0,,True
 56,1956,8,alfonso-de-portago,ferrari,ferrari,30,,DNF,9.0,6.0,0.0,Tyre,False
 56,1956,8,les-leston,connaught,alta,2,,DNF,19.0,6.0,0.0,Suspension,False
 56,1956,8,hermano-da-silva-ramos,gordini,gordini,8,,DNF,20.0,3.0,0.0,Engine,False
@@ -1426,11 +1426,11 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 57,1957,1,jean-behra,maserati,maserati,6,2.0,FIN,3.0,100.0,6.0,,False
 57,1957,1,carlos-menditeguy,maserati,maserati,8,3.0,FIN,8.0,99.0,4.0,,False
 57,1957,1,harry-schell,maserati,maserati,22,4.0,FIN,9.0,98.0,3.0,,False
-57,1957,1,alfonso-de-portago,ferrari,ferrari,20,5.0,FIN,10.0,98.0,1.0,,False
-57,1957,1,jose-froilan-gonzalez,ferrari,ferrari,20,5.0,FIN,,,1.0,,True
-57,1957,1,cesare-perdisa,ferrari,ferrari,18,6.0,FIN,11.0,98.0,0.0,,False
-57,1957,1,peter-collins,ferrari,ferrari,18,6.0,FIN,,,0.0,,True
-57,1957,1,wolfgang-von-trips,ferrari,ferrari,18,6.0,FIN,,,0.0,,True
+57,1957,1,alfonso-de-portago,ferrari,ferrari,20,5.0,FIN,10.0,49.0,1.0,,True
+57,1957,1,jose-froilan-gonzalez,ferrari,ferrari,20,5.0,FIN,,49.0,1.0,,True
+57,1957,1,cesare-perdisa,ferrari,ferrari,18,6.0,FIN,11.0,30.0,0.0,,True
+57,1957,1,peter-collins,ferrari,ferrari,18,6.0,FIN,,35.0,0.0,,True
+57,1957,1,wolfgang-von-trips,ferrari,ferrari,18,6.0,FIN,,33.0,0.0,,True
 57,1957,1,jo-bonnier,maserati,maserati,24,7.0,FIN,13.0,95.0,0.0,,False
 57,1957,1,stirling-moss,maserati,maserati,4,8.0,FIN,1.0,93.0,1.0,,False
 57,1957,1,alejandro-de-tomaso,ferrari,ferrari,26,9.0,FIN,12.0,91.0,0.0,,False
@@ -1445,10 +1445,10 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 58,1957,2,stuart-lewis-evans,connaught,alta,10,4.0,FIN,13.0,102.0,3.0,,False
 58,1957,2,maurice-trintignant,ferrari,ferrari,30,5.0,FIN,6.0,100.0,2.0,,False
 58,1957,2,jack-brabham,cooper,climax,14,6.0,FIN,15.0,100.0,0.0,,False
-58,1957,2,wolfgang-von-trips,ferrari,ferrari,24,7.0,FIN,9.0,95.0,0.0,Engine,False
-58,1957,2,mike-hawthorn,ferrari,ferrari,24,7.0,FIN,,,0.0,,True
-58,1957,2,giorgio-scarlatti,maserati,maserati,34,,DNF,14.0,64.0,0.0,Oil leak,False
-58,1957,2,harry-schell,maserati,maserati,34,,DNF,,,0.0,,True
+58,1957,2,wolfgang-von-trips,ferrari,ferrari,24,7.0,FIN,9.0,92.0,0.0,Engine,True
+58,1957,2,mike-hawthorn,ferrari,ferrari,24,7.0,FIN,,3.0,0.0,,True
+58,1957,2,giorgio-scarlatti,maserati,maserati,34,,DNF,14.0,42.0,0.0,Oil leak,True
+58,1957,2,harry-schell,maserati,maserati,34,,DNF,,22.0,0.0,,True
 58,1957,2,ron-flockhart,brm,brm,6,,DNF,11.0,60.0,0.0,Engine,False
 58,1957,2,carlos-menditeguy,maserati,maserati,36,,DNF,7.0,51.0,0.0,Spun off,False
 58,1957,2,ivor-bueb,connaught,alta,12,,DNF,16.0,47.0,0.0,Fuel leak,False
@@ -1501,8 +1501,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 60,1957,4,mike-hawthorn,ferrari,ferrari,14,4.0,FIN,7.0,76.0,3.0,,False
 60,1957,4,harry-schell,maserati,maserati,6,5.0,FIN,4.0,70.0,2.0,,False
 60,1957,4,jean-behra,maserati,maserati,4,6.0,FIN,2.0,70.0,0.0,,False
-60,1957,4,mike-macdowel,cooper,climax,24,7.0,FIN,15.0,68.0,0.0,,False
-60,1957,4,jack-brabham,cooper,climax,24,7.0,FIN,,,0.0,,True
+60,1957,4,mike-macdowel,cooper,climax,24,7.0,FIN,15.0,30.0,0.0,,True
+60,1957,4,jack-brabham,cooper,climax,24,7.0,FIN,,38.0,0.0,,True
 60,1957,4,stuart-lewis-evans,vanwall,vanwall,18,,DNF,10.0,30.0,0.0,Steering,False
 60,1957,4,carlos-menditeguy,maserati,maserati,8,,DNF,9.0,30.0,0.0,Engine,False
 60,1957,4,roy-salvadori,vanwall,vanwall,20,,DNF,6.0,25.0,0.0,Engine,False
@@ -1511,12 +1511,12 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 60,1957,4,horace-gould,maserati,maserati,30,,DNF,14.0,4.0,0.0,Halfshaft,False
 60,1957,4,jack-brabham,cooper,climax,22,,DNF,13.0,4.0,0.0,Accident,False
 60,1957,4,ron-flockhart,brm,brm,26,,DNF,11.0,2.0,0.0,Accident,False
-61,1957,5,tony-brooks,vanwall,vanwall,20,1.0,FIN,3.0,90.0,4.0,,False
-61,1957,5,stirling-moss,vanwall,vanwall,20,1.0,FIN,,,5.0,,True
+61,1957,5,tony-brooks,vanwall,vanwall,20,1.0,FIN,3.0,26.0,4.0,,True
+61,1957,5,stirling-moss,vanwall,vanwall,20,1.0,FIN,,64.0,5.0,,True
 61,1957,5,luigi-musso,ferrari,ferrari,14,2.0,FIN,10.0,90.0,6.0,,False
 61,1957,5,mike-hawthorn,ferrari,ferrari,10,3.0,FIN,5.0,90.0,4.0,,False
-61,1957,5,maurice-trintignant,ferrari,ferrari,16,4.0,FIN,9.0,88.0,3.0,,False
-61,1957,5,peter-collins,ferrari,ferrari,16,4.0,FIN,,,0.0,,True
+61,1957,5,maurice-trintignant,ferrari,ferrari,16,4.0,FIN,9.0,85.0,3.0,,True
+61,1957,5,peter-collins,ferrari,ferrari,16,4.0,FIN,,3.0,0.0,,True
 61,1957,5,roy-salvadori,cooper,climax,36,5.0,FIN,15.0,85.0,2.0,,False
 61,1957,5,bob-gerard,cooper,bristol,38,6.0,FIN,18.0,82.0,0.0,,False
 61,1957,5,stuart-lewis-evans,vanwall,vanwall,22,7.0,FIN,6.0,82.0,0.0,,False
@@ -1524,8 +1524,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 61,1957,5,jack-brabham,cooper,climax,34,,DNF,13.0,74.0,0.0,Clutch,False
 61,1957,5,jean-behra,maserati,maserati,4,,DNF,2.0,69.0,0.0,Clutch,False
 61,1957,5,peter-collins,ferrari,ferrari,12,,DNF,8.0,53.0,0.0,Water leak,False
-61,1957,5,stirling-moss,vanwall,vanwall,18,,DNF,1.0,51.0,0.0,Engine,False
-61,1957,5,tony-brooks,vanwall,vanwall,18,,DNF,,,0.0,,True
+61,1957,5,stirling-moss,vanwall,vanwall,18,,DNF,1.0,25.0,0.0,Engine,True
+61,1957,5,tony-brooks,vanwall,vanwall,18,,DNF,,26.0,0.0,,True
 61,1957,5,juan-manuel-fangio,maserati,maserati,2,,DNF,4.0,49.0,0.0,Engine,False
 61,1957,5,jack-fairman,brm,brm,24,,DNF,16.0,46.0,0.0,Engine,False
 61,1957,5,les-leston,brm,brm,26,,DNF,12.0,44.0,0.0,Engine,False
@@ -1577,15 +1577,15 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 64,1957,8,juan-manuel-fangio,maserati,maserati,2,2.0,FIN,4.0,87.0,6.0,,False
 64,1957,8,wolfgang-von-trips,ferrari,ferrari,36,3.0,FIN,8.0,85.0,4.0,,False
 64,1957,8,masten-gregory,maserati,maserati,26,4.0,FIN,11.0,84.0,3.0,,False
-64,1957,8,giorgio-scarlatti,maserati,maserati,8,5.0,FIN,12.0,84.0,1.0,,False
-64,1957,8,harry-schell,maserati,maserati,8,5.0,FIN,,,1.0,,True
+64,1957,8,giorgio-scarlatti,maserati,maserati,8,5.0,FIN,12.0,50.0,1.0,,True
+64,1957,8,harry-schell,maserati,maserati,8,5.0,FIN,,34.0,1.0,,True
 64,1957,8,mike-hawthorn,ferrari,ferrari,34,6.0,FIN,10.0,83.0,0.0,,False
 64,1957,8,tony-brooks,vanwall,vanwall,22,7.0,FIN,3.0,82.0,1.0,,False
 64,1957,8,luigi-musso,ferrari,ferrari,32,8.0,FIN,9.0,82.0,0.0,,False
 64,1957,8,paco-godia,maserati,maserati,10,9.0,FIN,15.0,81.0,0.0,,False
 64,1957,8,horace-gould,maserati,maserati,14,10.0,FIN,18.0,78.0,0.0,,False
-64,1957,8,andre-simon,maserati,maserati,28,11.0,FIN,16.0,72.0,0.0,,False
-64,1957,8,ottorino-volonterio,maserati,maserati,28,11.0,FIN,,,0.0,,True
+64,1957,8,andre-simon,maserati,maserati,28,11.0,FIN,16.0,40.0,0.0,,True
+64,1957,8,ottorino-volonterio,maserati,maserati,28,11.0,FIN,,32.0,0.0,,True
 64,1957,8,peter-collins,ferrari,ferrari,30,,DNF,7.0,62.0,0.0,Engine,False
 64,1957,8,jean-behra,maserati,maserati,6,,DNF,5.0,50.0,0.0,Overheating,False
 64,1957,8,stuart-lewis-evans,vanwall,vanwall,20,,DNF,1.0,49.0,0.0,Engine,False
@@ -1717,8 +1717,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 70,1958,6,roy-salvadori,cooper,climax,20,11.0,FIN,14.0,37.0,0.0,,False
 70,1958,6,jean-behra,brm,brm,14,,DNF,9.0,41.0,0.0,Fuel pump,False
 70,1958,6,harry-schell,brm,brm,16,,DNF,3.0,41.0,0.0,Overheating,False
-70,1958,6,stuart-lewis-evans,vanwall,vanwall,12,,DNF,10.0,35.0,0.0,Engine,False
-70,1958,6,tony-brooks,vanwall,vanwall,12,,DNF,,,0.0,,True
+70,1958,6,stuart-lewis-evans,vanwall,vanwall,12,,DNF,10.0,20.0,0.0,Engine,True
+70,1958,6,tony-brooks,vanwall,vanwall,12,,DNF,,15.0,0.0,,True
 70,1958,6,graham-hill,lotus,climax,24,,DNF,19.0,33.0,0.0,Overheating,False
 70,1958,6,paco-godia,maserati,maserati,40,,DNF,11.0,28.0,0.0,Accident,False
 70,1958,6,maurice-trintignant,brm,brm,18,,DNF,7.0,23.0,0.0,Fuel pump,False
@@ -1790,8 +1790,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 74,1958,10,tony-brooks,vanwall,vanwall,28,1.0,FIN,2.0,70.0,8.0,,False
 74,1958,10,mike-hawthorn,ferrari,ferrari,14,2.0,FIN,3.0,70.0,6.0,,False
 74,1958,10,phil-hill,ferrari,ferrari,18,3.0,FIN,7.0,70.0,5.0,,False
-74,1958,10,masten-gregory,maserati,maserati,32,4.0,FIN,11.0,69.0,0.0,,False
-74,1958,10,carroll-shelby,maserati,maserati,32,4.0,FIN,,,0.0,,True
+74,1958,10,masten-gregory,maserati,maserati,32,4.0,FIN,11.0,45.0,0.0,,True
+74,1958,10,carroll-shelby,maserati,maserati,32,4.0,FIN,,24.0,0.0,,True
 74,1958,10,roy-salvadori,cooper,climax,6,5.0,FIN,14.0,62.0,2.0,,False
 74,1958,10,graham-hill,lotus,climax,38,6.0,FIN,12.0,62.0,0.0,,False
 74,1958,10,cliff-allison,lotus,climax,36,7.0,FIN,16.0,61.0,0.0,,False
@@ -2033,8 +2033,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 84,1959,9,phil-cade,maserati,maserati,22,,DNS,18.0,,0.0,,False
 85,1960,1,bruce-mclaren,cooper,climax,16,1.0,FIN,13.0,80.0,8.0,,False
 85,1960,1,cliff-allison,ferrari,ferrari,24,2.0,FIN,7.0,80.0,6.0,,False
-85,1960,1,maurice-trintignant,cooper,climax,38,3.0,FIN,8.0,80.0,0.0,,False
-85,1960,1,stirling-moss,cooper,climax,38,3.0,FIN,,,0.0,,True
+85,1960,1,maurice-trintignant,cooper,climax,38,3.0,FIN,8.0,46.0,0.0,,True
+85,1960,1,stirling-moss,cooper,climax,38,3.0,FIN,,34.0,0.0,,True
 85,1960,1,carlos-menditeguy,cooper,maserati,6,4.0,FIN,12.0,80.0,3.0,,False
 85,1960,1,wolfgang-von-trips,ferrari,ferrari,30,5.0,FIN,5.0,79.0,2.0,,False
 85,1960,1,innes-ireland,lotus,climax,20,6.0,FIN,2.0,79.0,1.0,,False
@@ -2377,8 +2377,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 99,1961,5,gerry-ashmore,lotus,climax,40,,DNF,26.0,7.0,0.0,Ignition,False
 99,1961,5,henry-taylor,lotus,climax,30,,DNF,17.0,5.0,0.0,Accident,False
 99,1961,5,massimo-natili,cooper,maserati,62,,DNF,28.0,0.0,0.0,Gearbox,False
-99,1961,5,jack-fairman,ferguson,climax,26,,DSQ,20.0,56.0,0.0,Push start in pits,False
-99,1961,5,stirling-moss,ferguson,climax,26,,DSQ,,,0.0,,True
+99,1961,5,jack-fairman,ferguson,climax,26,,DSQ,20.0,39.0,0.0,Push start in pits,True
+99,1961,5,stirling-moss,ferguson,climax,26,,DSQ,,17.0,0.0,,True
 100,1961,6,stirling-moss,lotus,climax,7,1.0,FIN,3.0,15.0,9.0,,False
 100,1961,6,wolfgang-von-trips,ferrari,ferrari,3,2.0,FIN,5.0,15.0,6.0,,False
 100,1961,6,phil-hill,ferrari,ferrari,4,3.0,FIN,1.0,15.0,4.0,,False
@@ -2450,8 +2450,8 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 102,1961,8,roger-penske,cooper,climax,6,8.0,FIN,16.0,96.0,0.0,,False
 102,1961,8,peter-ryan,lotus,climax,16,9.0,FIN,13.0,96.0,0.0,,False
 102,1961,8,hap-sharp,cooper,climax,3,10.0,FIN,17.0,93.0,0.0,,False
-102,1961,8,olivier-gendebien,lotus,climax,21,11.0,FIN,15.0,92.0,0.0,,False
-102,1961,8,masten-gregory,lotus,climax,21,11.0,FIN,,,0.0,,True
+102,1961,8,olivier-gendebien,lotus,climax,21,11.0,FIN,15.0,30.0,0.0,,True
+102,1961,8,masten-gregory,lotus,climax,21,11.0,FIN,,62.0,0.0,,True
 102,1961,8,roy-salvadori,cooper,climax,19,,DNF,12.0,96.0,0.0,Engine,False
 102,1961,8,lloyd-ruby,lotus,climax,26,,DNF,19.0,76.0,0.0,Magneto,False
 102,1961,8,jim-hall,lotus,climax,17,,DNF,18.0,76.0,0.0,Fuel leak,False
@@ -3052,14 +3052,14 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 130,1964,9,richie-ginther,brm,brm,4,4.0,FIN,13.0,107.0,3.0,,False
 130,1964,9,walt-hansgen,lotus,climax,17,5.0,FIN,17.0,107.0,2.0,,False
 130,1964,9,trevor-taylor,brp,brm,12,6.0,FIN,15.0,106.0,1.0,,False
-130,1964,9,mike-spence,lotus,climax,2,7.0,FIN,6.0,102.0,0.0,Out of fuel,False
-130,1964,9,jim-clark,lotus,climax,2,7.0,FIN,,,0.0,,True
+130,1964,9,mike-spence,lotus,climax,2,7.0,FIN,6.0,54.0,0.0,Out of fuel,True
+130,1964,9,jim-clark,lotus,climax,2,7.0,FIN,,48.0,0.0,,True
 130,1964,9,mike-hailwood,lotus,brm,14,8.0,FIN,16.0,101.0,0.0,Oil pipe,False
 130,1964,9,dan-gurney,brabham,climax,6,,DNF,3.0,69.0,0.0,Oil pressure,False
 130,1964,9,hap-sharp,brabham,brm,23,,NC,18.0,65.0,0.0,,False
 130,1964,9,lorenzo-bandini,ferrari,ferrari,8,,DNF,8.0,58.0,0.0,Engine,False
-130,1964,9,jim-clark,lotus,climax,1,,DNF,1.0,54.0,0.0,Fuel injection,False
-130,1964,9,mike-spence,lotus,climax,1,,DNF,,,0.0,,True
+130,1964,9,jim-clark,lotus,climax,1,,DNF,1.0,49.0,0.0,Fuel injection,True
+130,1964,9,mike-spence,lotus,climax,1,,DNF,,5.0,0.0,,True
 130,1964,9,ronnie-bucknum,honda,honda,25,,DNF,14.0,50.0,0.0,Engine,False
 130,1964,9,chris-amon,lotus,brm,15,,DNF,11.0,47.0,0.0,Starter,False
 130,1964,9,jo-bonnier,brabham,climax,16,,DNF,9.0,37.0,0.0,Axle,False
