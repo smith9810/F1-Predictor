@@ -26209,7 +26209,7 @@ race_id,season,round,driver,constructor,engine,number,pos,status,grid,laps,point
 1095,2023,16,alexander-albon,williams,mercedes,23,,DNF,13.0,26.0,0.0,Undertray,False
 1095,2023,16,logan-sargeant,williams,mercedes,2,,DNF,20.0,22.0,0.0,Undertray,False
 1095,2023,16,lance-stroll,aston-martin,mercedes,18,,DNF,17.0,20.0,0.0,Rear wing,False
-1095,2023,16,sergio-perez,red-bull,honda-rbpt,11,,DNF,5.0,15.0,0.0,Withdrew,False
+1095,2023,16,sergio-perez,red-bull,honda-rbpt,11,,DNF,5.0,15.0,0.0,Collision damage,False
 1095,2023,16,valtteri-bottas,alfa-romeo,ferrari,77,,DNF,16.0,7.0,0.0,Undertray,False
 1096,2023,17,max-verstappen,red-bull,honda-rbpt,1,1.0,FIN,1.0,57.0,26.0,,False
 1096,2023,17,oscar-piastri,mclaren,mercedes,81,2.0,FIN,6.0,57.0,18.0,,False
